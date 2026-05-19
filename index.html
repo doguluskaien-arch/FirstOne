@@ -95,88 +95,10 @@
 </head>
 <body class="antialiased selection:bg-purple-500/30 selection:text-purple-200">
 
-    <!-- 頂部導航列 -->
-    <header class="fixed top-0 left-0 w-full z-50 bg-darkBg/80 backdrop-blur-md border-b border-white/5">
-        <div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
-            
-            <!-- 靠左：LOGO 與選單 -->
-            <div class="flex items-center space-x-8">
-                <div class="flex items-center space-x-3 cursor-pointer" onclick="scrollToSelector('body')">
-                    <!-- Logo Mark (SVG) -->
-                    <div class="w-9 h-9 rounded-xl bg-gradient-to-tr from-indigo-600 via-purple-600 to-pink-500 flex items-center justify-center shadow-lg shadow-indigo-500/20">
-                        <svg class="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
-                        </svg>
-                    </div>
-                    <span class="font-bold text-xl tracking-tight bg-gradient-to-r from-white via-neutral-100 to-neutral-400 bg-clip-text text-transparent">Morsinna</span>
-                </div>
-                
-                <!-- 導航選單 -->
-                <nav class="hidden md:flex items-center space-x-6 text-sm font-medium text-neutral-400">
-                    <a href="#" class="hover:text-white transition" data-i18n="nav-home">首頁</a>
-                    <a href="#professional-tools" class="hover:text-white transition" data-i18n="nav-tools">專業工具</a>
-                    <a href="#api-integration" class="hover:text-white transition" data-i18n="nav-models">模型廣場</a>
-                    <a href="#api-integration" class="hover:text-white transition" data-i18n="nav-docs">文件</a>
-                </nav>
-            </div>
-
-            <!-- 靠右：（Scale more, Cost less） 鈴鐺 語言 登入/註冊 -->
-            <div class="flex items-center space-x-4">
-                <!-- 標語 (大螢幕顯示) -->
-                <span class="hidden lg:inline-block text-xs font-mono text-indigo-400 bg-indigo-950/40 border border-indigo-500/20 px-2.5 py-1 rounded-full">
-                    Scale more, Cost less
-                </span>
-
-                <!-- 鈴鐺 ICON -->
-                <button onclick="openNotificationModal()" class="relative text-neutral-400 hover:text-white transition p-1.5 rounded-lg hover:bg-white/5" aria-label="Notifications">
-                    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
-                    </svg>
-                    <!-- 紅色未讀呼吸提示點 -->
-                    <span class="absolute top-1 right-1 flex h-1.5 w-1.5">
-                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-pink-400 opacity-75"></span>
-                        <span class="relative inline-flex rounded-full h-1.5 w-1.5 bg-pink-500"></span>
-                    </span>
-                </button>
-
-                <!-- 語言選擇 (高質感下拉選單) -->
-                <div class="relative inline-block text-left" id="lang-dropdown-wrapper">
-                    <button onclick="toggleLangDropdown(event)" class="flex items-center space-x-1 text-neutral-400 hover:text-white transition p-1.5 rounded-lg hover:bg-white/5 focus:outline-none" aria-label="Language Selector" aria-haspopup="true" aria-expanded="false">
-                        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9" />
-                        </svg>
-                        <span id="current-lang-text" class="text-xs font-semibold hidden sm:inline">繁中</span>
-                        <svg class="w-3 h-3 opacity-65 hidden sm:inline" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
-                        </svg>
-                    </button>
-                    <!-- 下拉選單彈出框 -->
-                    <div id="lang-dropdown-menu" class="hidden absolute right-0 mt-2 w-28 origin-top-right rounded-xl bg-darkCard border border-white/10 shadow-2xl focus:outline-none z-50 overflow-hidden">
-                        <div class="py-1">
-                            <button onclick="changeLang('繁中', '繁體中文', '已切換為繁體中文界面。')" class="w-full text-left px-4 py-2.5 text-xs font-medium text-neutral-300 hover:bg-white/5 hover:text-white transition-colors">
-                                繁體中文
-                            </button>
-                            <button onclick="changeLang('简中', '简体中文', '已切换为简体中文界面。')" class="w-full text-left px-4 py-2.5 text-xs font-medium text-neutral-300 hover:bg-white/5 hover:text-white transition-colors border-t border-white/5">
-                                简体中文
-                            </button>
-                            <button onclick="changeLang('EN', 'English', 'Language switched to English.')" class="w-full text-left px-4 py-2.5 text-xs font-medium text-neutral-300 hover:bg-white/5 hover:text-white transition-colors border-t border-white/5">
-                                English
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 登入/註冊 -->
-                <button onclick="simulateRegister()" class="px-4 py-2 rounded-lg bg-white/10 hover:bg-white/15 text-white text-sm font-semibold border border-white/10 transition-all" data-i18n="nav-login">
-                    登入/註冊
-                </button>
-            </div>
-
-        </div>
-    </header>
+    <!-- 頂部導航列已由父框 React TopNavBar 提供，iframe 內不再渲染 -->
 
     <!-- Hero Section -->
-    <section class="relative pt-32 pb-24 md:pt-40 md:pb-32 overflow-hidden flex flex-col items-center justify-center px-4">
+    <section class="relative pt-12 pb-24 md:pt-16 md:pb-32 overflow-hidden flex flex-col items-center justify-center px-4">
         <!-- 背景炫光裝飾 -->
         <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-indigo-600/10 rounded-full blur-[120px] pointer-events-none"></div>
         <div class="absolute top-1/3 left-1/3 w-[300px] h-[300px] bg-pink-500/5 rounded-full blur-[100px] pointer-events-none"></div>
@@ -470,7 +392,7 @@
             <!-- 行動呼籲按鈕組 (CTA Group) -->
             <div class="mt-16 flex flex-col sm:flex-row items-center justify-center gap-4 max-w-2xl mx-auto px-4">
                 <!-- 按鈕 1 (主推，靛藍背景與發光效果) -->
-                <button onclick="simulateApiKeyGeneration()" class="w-full sm:w-auto px-7 py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl transition duration-300 flex items-center justify-center space-x-2 indigo-glow text-sm md:text-base">
+                <a target="_top" href="/api-keys" class="w-full sm:w-auto px-7 py-4 bg-indigo-600 hover:bg-indigo-500 text-white font-bold rounded-xl transition duration-300 flex items-center justify-center space-x-2 indigo-glow text-sm md:text-base">
                     <!-- Icon Left -->
                     <svg class="w-5 h-5 text-indigo-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" />
@@ -480,15 +402,15 @@
                     <svg class="w-4 h-4 text-indigo-200" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
                     </svg>
-                </button>
+                </a>
 
                 <!-- 按鈕 2 (次要，透明白邊) -->
-                <button onclick="scrollToSelector('#professional-tools')" class="w-full sm:w-auto px-7 py-4 bg-white/5 hover:bg-white/10 text-white font-semibold rounded-xl border border-white/20 hover:border-white/30 transition duration-300 flex items-center justify-center space-x-2 text-sm md:text-base">
+                <a target="_top" href="/docs" class="w-full sm:w-auto px-7 py-4 bg-white/5 hover:bg-white/10 text-white font-semibold rounded-xl border border-white/20 hover:border-white/30 transition duration-300 flex items-center justify-center space-x-2 text-sm md:text-base">
                     <svg class="w-5 h-5 text-neutral-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                         <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
                     </svg>
                     <span data-i18n="api-btn-docs">View API Docs</span>
-                </button>
+                </a>
 
                 <!-- 按鈕 3 (次要，透明白邊) -->
                 <button onclick="scrollToSelector('#core-values')" class="w-full sm:w-auto px-7 py-4 bg-white/5 hover:bg-white/10 text-white font-semibold rounded-xl border border-white/20 hover:border-white/30 transition duration-300 flex items-center justify-center space-x-2 text-sm md:text-base">
@@ -834,9 +756,9 @@
             </p>
 
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
-                <button onclick="simulateRegister()" class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white font-bold rounded-xl transition duration-300 shadow-xl shadow-indigo-600/20 text-sm md:text-base" data-i18n="footer-btn-free">
+                <a target="_top" href="/login" class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-500 hover:to-indigo-500 text-white font-bold rounded-xl transition duration-300 shadow-xl shadow-indigo-600/20 text-sm md:text-base text-center" data-i18n="footer-btn-free">
                     免費註冊，開始省錢
-                </button>
+                </a>
                 <button onclick="simulateContact()" class="w-full sm:w-auto px-8 py-4 bg-white/5 hover:bg-white/10 text-neutral-300 font-semibold rounded-xl border border-white/10 hover:border-white/20 transition duration-300 text-sm md:text-base" data-i18n="footer-btn-enterprise">
                     聯繫專家獲取企業方案
                 </button>
@@ -853,105 +775,8 @@
         </div>
     </footer>
 
-    <!-- 系統公告彈跳視窗 (Modal Overlay) -->
-    <div id="notification-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300" onclick="closeNotificationModal()">
-        <!-- Modal Content Box -->
-        <div class="relative w-full max-w-4xl bg-[#0d0d0d] border border-white/10 rounded-2xl p-6 md:p-8 text-white shadow-2xl overflow-y-auto max-h-[90vh] flex flex-col justify-between" onclick="event.stopPropagation()">
-            
-            <!-- 右上角關閉按鈕 -->
-            <button onclick="closeNotificationModal()" class="absolute top-4 right-4 md:top-6 md:right-6 text-neutral-400 hover:text-white transition p-1 rounded-lg hover:bg-white/5" aria-label="Close Modal">
-                <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
-                </svg>
-            </button>
+    <!-- 系統公告彈跳視窗已隨 header 鈴鐺 trigger 一併移除（觸發者已不存在）-->
 
-            <!-- 頂部標題與說明 -->
-            <div class="mb-6">
-                <h3 class="text-xl md:text-2xl font-bold tracking-tight" data-i18n="modal-ann-title">系統公告</h3>
-                <p class="text-xs md:text-sm text-neutral-500 mt-1" data-i18n="modal-ann-sub">新公告會在首次進入網站時自動彈出，你也可以隨時在這裡查看最近 60 天歷史。</p>
-            </div>
-
-            <!-- 歷史消息中心 Banner 卡片 -->
-            <div class="bg-white/[0.03] border border-white/5 p-5 rounded-2xl flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 mb-6">
-                <div class="flex items-start space-x-4 flex-1">
-                    <div class="w-12 h-12 rounded-xl bg-indigo-500/10 border border-indigo-500/20 flex items-center justify-center text-indigo-400 flex-shrink-0">
-                        <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
-                        </svg>
-                    </div>
-                    <div class="space-y-1">
-                        <h4 class="font-bold text-neutral-100 flex items-center gap-2">
-                            <span data-i18n="modal-history-center">歷史消息中心</span>
-                            <span class="text-[10px] font-semibold text-pink-300 bg-pink-950/40 border border-pink-500/20 px-2 py-0.5 rounded" data-i18n="modal-history-days">最近 60 天</span>
-                        </h4>
-                        <p class="text-xs text-neutral-400 leading-relaxed max-w-xl" data-i18n="modal-history-desc">登錄時自動彈出最新未讀公告，關閉後仍可通過右上角按鈕回看歷史。</p>
-                    </div>
-                </div>
-                <!-- 統計數據板塊 -->
-                <div class="flex items-center space-x-4 w-full lg:w-auto">
-                    <div class="flex-1 lg:flex-none bg-white/[0.02] border border-white/5 rounded-xl p-3 text-center min-w-[100px]">
-                        <span class="text-[10px] text-neutral-400 block mb-0.5" data-i18n="modal-history-count-title">歷史條數</span>
-                        <span class="text-xl font-bold text-white font-mono">1</span>
-                    </div>
-                    <div class="flex-1 lg:flex-none bg-white/[0.02] border border-white/5 rounded-xl p-3 min-w-[150px]">
-                        <span class="text-[10px] text-neutral-400 block mb-0.5" data-i18n="modal-history-latest-title">最新發布</span>
-                        <span class="text-xs font-bold text-neutral-200 block" data-i18n="modal-ann-latest-subject">Claude 緩存修復</span>
-                        <span class="text-[9px] text-neutral-500 block font-mono mt-0.5">2026-04-19 06:13</span>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 公告列表與詳細內容區塊 -->
-            <div class="flex-1 overflow-y-auto pr-2 space-y-6">
-                <h4 class="text-xs font-bold text-indigo-400 uppercase tracking-widest flex items-center gap-2 mb-4">
-                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                    <span data-i18n="modal-history-timeline">公告歷史</span>
-                </h4>
-
-                <!-- 公告列表項目 (Claude 緩存修復) -->
-                <div class="relative pl-6 border-l border-white/10 py-1">
-                    <!-- 時間軸亮點 -->
-                    <div class="absolute -left-1.5 top-2 w-3 h-3 rounded-full bg-indigo-500 border-2 border-[#0d0d0d] flex items-center justify-center">
-                        <span class="w-1 h-1 bg-white rounded-full"></span>
-                    </div>
-
-                    <!-- 頂部屬性狀態列 -->
-                    <div class="flex items-center space-x-3 mb-2 text-xs">
-                        <span class="text-[10px] font-bold text-indigo-400 bg-indigo-950/40 border border-indigo-500/20 px-2 py-0.5 rounded" data-i18n="modal-ann-default-tag">默認</span>
-                        <span class="text-neutral-500 font-mono" data-i18n="modal-ann-detail-time">0 個月前 2026-04-19 06:13</span>
-                    </div>
-
-                    <!-- 主要內容框 -->
-                    <div class="bg-white/[0.01] border border-white/5 rounded-2xl p-5 md:p-6 space-y-4">
-                        <h5 class="text-lg font-bold text-white flex items-center gap-2">
-                            <span data-i18n="modal-ann-detail-title">Claude 緩存修復</span>
-                        </h5>
-                        
-                        <p class="text-sm text-neutral-300 leading-relaxed" data-i18n-html="modal-ann-detail-p1">
-                            近期我們發現並修復了 Claude 模型 prompt cache 計費的一處問題：對 <code class="bg-indigo-950/40 text-indigo-300 border border-indigo-500/20 px-1.5 py-0.5 rounded font-mono text-xs">claude-sonnet-4-6</code>、<code class="bg-indigo-950/40 text-indigo-300 border border-indigo-500/20 px-1.5 py-0.5 rounded font-mono text-xs">claude-opus-4-6</code> 在命中 cache時，讀取價未按官方規範計費。本次更新同時加入對 Anthropic 最新 5 分鐘 / 1 小時 TTL 兩檔 cache 寫入的完整支持。
-                        </p>
-                        
-                        <p class="text-sm text-neutral-300 leading-relaxed" data-i18n="modal-ann-detail-p2">
-                            此前多扣的費用已按日誌重新核算，全額退回到受影響帳號的額度中。如對金額有疑問，歡迎聯繫。
-                        </p>
-                        
-                        <p class="text-sm text-neutral-300 flex items-center gap-1.5" data-i18n="modal-ann-detail-p3">
-                            對由此帶來的不便深感抱歉 🙇‍♂️
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 底部關閉控制區 -->
-            <div class="border-t border-white/5 pt-4 mt-6 flex justify-end">
-                <button onclick="closeNotificationModal()" class="px-6 py-2.5 bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl text-sm transition duration-300 shadow-lg shadow-indigo-600/20" data-i18n="modal-btn-close">
-                    關閉
-                </button>
-            </div>
-        </div>
-    </div>
 
     <!-- 圖片生成細節彈出視窗 (Image Detail Modal) -->
     <div id="image-detail-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/95 backdrop-blur-md opacity-0 pointer-events-none transition-all duration-300" onclick="closeImageDetailModal()">
@@ -1451,81 +1276,15 @@
             }
         }
 
-        // 語言下拉選單切換
-        function toggleLangDropdown(event) {
-            event.stopPropagation();
-            const menu = document.getElementById('lang-dropdown-menu');
-            const isHidden = menu.classList.contains('hidden');
-            
-            if (isHidden) {
-                menu.classList.remove('hidden');
-            } else {
-                menu.classList.add('hidden');
-            }
-        }
-
-        // 點擊變更語言選項
-        function changeLang(langCode, langTitle, toastMessage) {
-            // 更新目前語言指示文字
-            document.getElementById('current-lang-text').innerText = langCode;
-            document.getElementById('lang-dropdown-menu').classList.add('hidden');
-            
-            // 呼叫多語系引擎動態轉換網頁文字
-            applyTranslations(langCode);
-            
-            // 顯示反饋
-            showToast(langCode === 'EN' ? 'Language Setting' : '語言設定', toastMessage, 'success');
-        }
-
-        // 點擊網頁外部時自動收回語言下拉選單
-        window.addEventListener('click', function(e) {
-            const wrapper = document.getElementById('lang-dropdown-wrapper');
-            const menu = document.getElementById('lang-dropdown-menu');
-            if (wrapper && !wrapper.contains(e.target)) {
-                menu.classList.add('hidden');
-            }
-        });
-
-        // 模擬獲取金鑰
-        function simulateApiKeyGeneration() {
-            const feedback = document.getElementById('api-feedback');
-            feedback.classList.remove('hidden');
-            scrollToSelector('#api-feedback');
-            
-            const currentLang = document.getElementById('current-lang-text').innerText;
-            const title = currentLang === 'EN' ? "Key Generated" : "金鑰已生成";
-            const desc = currentLang === 'EN' ? "Your unique Morsinna test key has been generated" : "您的專屬 Morsinna 測試 Key 已生成完畢";
-            showToast(title, desc, 'success');
-        }
-
-        // 註冊與聯繫專家
-        function simulateRegister() {
-            const currentLang = document.getElementById('current-lang-text').innerText;
-            const title = currentLang === 'EN' ? "Registered Successfully" : "註冊成功";
-            const desc = currentLang === 'EN' ? "Welcome to Morsinna! Please check your email for integration guide." : "感謝您加入 Morsinna！系統已向您發送測試引導郵件。";
-            showToast(title, desc, 'success');
-        }
+        // ── 語言狀態（iframe 內鎖定 繁中；語系切換由父框 React 控制）
+        function getCurrentLang() { return '繁中'; }
 
         // 聯繫專家專用
         function simulateContact() {
-            const currentLang = document.getElementById('current-lang-text').innerText;
+            const currentLang = getCurrentLang();
             const title = currentLang === 'EN' ? "Request Received" : "收到請求";
             const desc = currentLang === 'EN' ? "An enterprise specialist will contact you within 24 hours." : "企業客戶專員將於 24 小時內與您取得聯繫，為您定制路由策略。";
             showToast(title, desc, 'success');
-        }
-
-        // 打開公告彈窗
-        function openNotificationModal() {
-            const modal = document.getElementById('notification-modal');
-            modal.classList.remove('opacity-0', 'pointer-events-none');
-            modal.classList.add('opacity-100');
-        }
-
-        // 關閉公告彈窗
-        function closeNotificationModal() {
-            const modal = document.getElementById('notification-modal');
-            modal.classList.add('opacity-0', 'pointer-events-none');
-            modal.classList.remove('opacity-100');
         }
 
         // 打開生圖細節彈窗
@@ -1630,7 +1389,7 @@
 
         async function runPromptOptimization() {
             const inputVal = document.getElementById('sandbox-input').value.trim();
-            const currentLang = document.getElementById('current-lang-text').innerText;
+            const currentLang = getCurrentLang();
             
             if (!inputVal) {
                 const title = currentLang === 'EN' ? "Input Required" : "請輸入內容";
@@ -1697,7 +1456,7 @@
         function copyOptimizedPrompt() {
             const content = document.getElementById('sandbox-optimized-box').innerText;
             navigator.clipboard.writeText(content);
-            const currentLang = document.getElementById('current-lang-text').innerText;
+            const currentLang = getCurrentLang();
             const title = currentLang === 'EN' ? "Copied" : "已複製";
             const desc = currentLang === 'EN' ? "Optimized prompt copied to clipboard!" : "優化後的 Prompt 已複製至剪貼簿！";
             showToast(title, desc, 'success');
