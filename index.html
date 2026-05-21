@@ -524,14 +524,6 @@
                     </svg>
                     <span data-i18n="api-btn-docs">View API Docs</span>
                 </a>
-
-                <!-- 按鈕 3 (次要，透明白邊) -->
-                <button onclick="scrollToSelector('#core-values')" class="w-full sm:w-auto px-7 py-4 bg-white/5 hover:bg-white/10 text-white font-semibold rounded-xl border border-white/20 hover:border-white/30 transition duration-300 flex items-center justify-center space-x-2 text-sm md:text-base">
-                    <svg class="w-5 h-5 text-neutral-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
-                    </svg>
-                    <span data-i18n="api-btn-skills">Skills</span>
-                </button>
             </div>
 
             <!-- API 獲取反饋訊息框 (隱藏，交互時顯示) -->
@@ -598,7 +590,7 @@
                 <!-- 右側：ComfyUI 示意區已替換為影片預覽 -->
                 <div class="lg:col-span-7">
                     <div class="relative bg-[#0b0b12] border border-white/10 rounded-2xl p-4 shadow-2xl overflow-hidden aspect-[4/3] md:aspect-[16/10] flex items-center justify-center">
-                        <video controls class="w-full h-full object-cover rounded-xl" playsinline>
+                        <video autoplay loop muted class="w-full h-full object-cover rounded-xl" playsinline>
                             <source src="pic/comfyui.webm" type="video/webm">
                             您的瀏覽器不支援影片播放。
                         </video>
@@ -810,9 +802,9 @@
                 // Tools Support
                 'tools-badge': 'Professional Tools',
                 'tools-title': '支援專業工作流整合',
-                'tools-desc': 'Morsinna 不僅提供標準化的模型調度 API，更深度支援 AI 創作者、設計師與系統工程師最推崇的專業工具生態系。無需重新編寫底層代碼，即可將最強大的路由與故障自癒機制直接接入現有的工作流。',
+                'tools-desc': 'Morsinna 不僅提供標準化的模型調度 API，更深度支援 AI 創作者、設計師與系統工程師最推崇的專業工具生態系。無需重新編寫底層代碼，即可將最強大AI引擎技術與影片渲染效果直接接入現有的工作流。',
                 'tools-feature1-title': '1. 完美支援 ComfyUI 生態',
-                'tools-feature1-desc': '提供專屬的 <span class="text-indigo-400 font-semibold">Morsinna ComfyUI 自訂節點套件</span>。一鍵無縫橋接，在 Stable Diffusion、Flux 等圖像生成模型日常工作流中，自動對多路 API 進行負載平衡與動態路由，確保渲染永不中斷，GPU 算力成本直降 40%！',
+                'tools-feature1-desc': '提供專屬的 <span class="text-indigo-400 font-semibold">Morsinna ComfyUI 自訂節點套件</span>。一鍵無縫橋接，在設計AI模型生成圖像的日常工作流中，自動對接多模型API進行負載平衡與動態路由，確保渲染永不中斷',
                 'tools-feature2-title': '2. 即時生成預覽與鏈路分析',
                 'tools-feature2-desc': '專為節點工作流設計的實時監視面板。在執行大型複雜渲染任務時，隨時擷取節點圖片快照。透過整合的 OTLP 追蹤，清楚了解每一階段的工作流延遲與 Token 預算損耗。',
                 // Node Visual elements
@@ -911,9 +903,9 @@
                 // Tools Support
                 'tools-badge': 'Professional Tools',
                 'tools-title': '支持专业工作流整合',
-                'tools-desc': 'Morsinna 不仅提供标准化的模型调度 API，更深度支持 AI 创作者、设计师与系统工程师最推崇的专业工具生态系。无需重新编写底层代码，即可将最强大的路由与故障自愈机制直接接入现有的工作流。',
+                'tools-desc': 'Morsinna 不仅提供标准化的模型调度 API，更深度支持 AI 创作者、设计师与系统工程师最推崇的专业工具生态系。无需重新编写底层代码，即可将最强大AI引擎技术与影片渲染效果直接接入现有的工作流。',
                 'tools-feature1-title': '1. 完美支持 ComfyUI 生态',
-                'tools-feature1-desc': '提供专属的 <span class="text-indigo-400 font-semibold">Morsinna ComfyUI 自定义节点套件</span>。一键无缝桥接，在 Stable Diffusion、Flux 等图像生成模型日常工作流中，自动对多路 API 进行负载均衡与动态路由，确保渲染永不中断，GPU 算力成本直降 40%！',
+                'tools-feature1-desc': '提供专属的 <span class="text-indigo-400 font-semibold">Morsinna ComfyUI 自定义节点套件</span>。一键无缝桥接，在设计AI模型生成图像的日常工作流中，自动对接多模型API进行负载均衡与动态路由，确保渲染永不中断',
                 'tools-feature2-title': '2. 即时生成预览与链路分析',
                 'tools-feature2-desc': '专为节点工作流设计的实时监视面板。在执行大型复杂渲染任务时，随时获取节点图片快照。通过整合的 OTLP 追踪，清楚了解每一阶段的工作流延迟与 Token 预算损耗。',
                 // Node Visual elements
@@ -1012,9 +1004,9 @@
                 // Tools Support
                 'tools-badge': 'Professional Tools',
                 'tools-title': 'Support Professional Workflow Integration',
-                'tools-desc': 'Morsinna does not just provide API routing; we deeply integrate with the creator tools engineers love. Wire dynamic fallback routes into existing projects without rewriting base configurations.',
+                'tools-desc': 'Morsinna does not just provide API routing; we deeply integrate with the creator tools engineers love. Wire powerful AI engine technology and video rendering capabilities directly into your existing workflows.',
                 'tools-feature1-title': '1. Native ComfyUI Support',
-                'tools-feature1-desc': 'Dedicated <span class="text-indigo-400 font-semibold">Morsinna ComfyUI Node Suite</span>. Balance APIs in real-time on SD & Flux pipelines. Rerender with zero downtime while cutting GPU compute costs by 40%!',
+                'tools-feature1-desc': 'Dedicated <span class="text-indigo-400 font-semibold">Morsinna ComfyUI Node Suite</span>. Seamlessly integrate and connect to multiple model APIs in AI image generation workflows. Balance APIs in real-time across diverse models. Rerender with zero downtime',
                 'tools-feature2-title': '2. Instant Preview & Cost Analysis',
                 'tools-feature2-desc': 'Live node monitoring captures generation previews at each step. Coupled with OTLP tracing, inspect processing latencies and token budgets on the fly.',
                 // Node Visual elements
@@ -1097,8 +1089,13 @@
             }
         }
 
-        // ── 語言狀態（iframe 內鎖定 繁中；語系切換由父框 React 控制）
-        function getCurrentLang() { return '繁中'; }
+        // ── 語言狀態（從 query string 讀取 lang 參數，預設為繁體中文）
+        function getCurrentLang() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const lang = urlParams.get('lang');
+            const supportedLangs = ['繁中', '简中', 'EN'];
+            return supportedLangs.includes(lang) ? lang : '繁中';
+        }
 
         // 聯繫專家專用
         function simulateContact() {
@@ -1369,9 +1366,10 @@
             }
         }
 
-        // 網頁載入完畢預設初始化為繁體中文
+        // 網頁載入完畢初始化語言設定（根據 query string 參數，預設英文）
         window.onload = function() {
-            applyTranslations('繁中');
+            const currentLang = getCurrentLang();
+            applyTranslations(currentLang);
         }
     </script>
 </body>
