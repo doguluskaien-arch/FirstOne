@@ -595,198 +595,13 @@
                     </div>
                 </div>
 
-                <!-- 右側：ComfyUI 節點工作流示意圖 (完美模擬 node 介面的純 CSS/SVG 高科技示意圖) -->
+                <!-- 右側：ComfyUI 示意區已替換為影片預覽 -->
                 <div class="lg:col-span-7">
-                    <div class="relative bg-[#0b0b12] border border-white/10 rounded-2xl p-4 shadow-2xl overflow-hidden aspect-[4/3] md:aspect-[16/10] flex flex-col justify-between group">
-                        
-                        <!-- 畫布網格背景 (Canvas Grid) -->
-                        <div class="absolute inset-0 opacity-[0.06] pointer-events-none" style="background-image: linear-gradient(to right, #ffffff 1px, transparent 1px), linear-gradient(to bottom, #ffffff 1px, transparent 1px); background-size: 24px 24px;"></div>
-                        <div class="absolute inset-0 bg-gradient-to-tr from-[#050505] via-transparent to-indigo-900/10 pointer-events-none"></div>
-
-                        <!-- 頂部視窗控制列 -->
-                        <div class="relative z-20 flex items-center justify-between border-b border-white/5 pb-3 mb-4 bg-[#0b0b12]/80 backdrop-blur-sm -mx-4 -mt-4 p-4">
-                            <div class="flex items-center space-x-2">
-                                <span class="w-3 h-3 rounded-full bg-red-500/80 shadow-[0_0_5px_rgba(239,68,68,0.5)]"></span>
-                                <span class="w-3 h-3 rounded-full bg-yellow-500/80 shadow-[0_0_5px_rgba(234,179,8,0.5)]"></span>
-                                <span class="w-3 h-3 rounded-full bg-green-500/80 shadow-[0_0_5px_rgba(34,197,94,0.5)]"></span>
-                                <div class="flex items-center ml-4 space-x-2 bg-black/40 px-3 py-1 rounded-md border border-white/5">
-                                    <svg class="w-3.5 h-3.5 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" /></svg>
-                                    <span class="text-[11px] font-mono text-neutral-300">ComfyUI_Morsinna_Dynamic_Routing.json</span>
-                                </div>
-                            </div>
-                            <div class="flex items-center space-x-3">
-                                <span class="flex items-center text-[9px] font-mono text-emerald-400 bg-emerald-950/30 border border-emerald-500/20 px-2 py-0.5 rounded shadow-[0_0_10px_rgba(16,185,129,0.2)]">
-                                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 mr-1.5 animate-pulse"></span>
-                                    LIVE SYNC
-                                </span>
-                            </div>
-                        </div>
-
-                        <!-- 節點工作區 (Node Editor Area) - 使用相對定位畫布 -->
-                        <div class="relative w-full h-full flex-1 overflow-hidden rounded-xl border border-white/5 bg-black/40">
-                            
-                            <!-- SVG 連接線 (Z-index 10) -->
-                            <svg class="absolute inset-0 w-full h-full z-10 pointer-events-none" xmlns="http://www.w3.org/2000/svg">
-                                <defs>
-                                    <linearGradient id="edge-model" x1="0%" y1="0%" x2="100%" y2="0%">
-                                        <stop offset="0%" stop-color="#f59e0b" />
-                                        <stop offset="100%" stop-color="#8b5cf6" />
-                                    </linearGradient>
-                                    <linearGradient id="edge-routed" x1="0%" y1="0%" x2="100%" y2="0%">
-                                        <stop offset="0%" stop-color="#8b5cf6" />
-                                        <stop offset="100%" stop-color="#10b981" />
-                                    </linearGradient>
-                                    <linearGradient id="edge-latent" x1="0%" y1="0%" x2="100%" y2="0%">
-                                        <stop offset="0%" stop-color="#ec4899" />
-                                        <stop offset="100%" stop-color="#3b82f6" />
-                                    </linearGradient>
-                                </defs>
-
-                                <!-- Edges (貝茲曲線) -->
-                                <!-- Checkpoint -> Router (Model) -->
-                                <path d="M 170 50 C 230 50, 220 110, 280 110" fill="none" stroke="url(#edge-model)" stroke-width="2.5" class="opacity-70" />
-                                <!-- Checkpoint -> KSampler (CLIP - 虛線背景線) -->
-                                <path d="M 170 75 C 300 75, 400 30, 520 30" fill="none" stroke="#525252" stroke-width="1.5" stroke-dasharray="4 4" class="opacity-50" />
-                                <!-- Empty Latent -> KSampler (Latent) -->
-                                <path d="M 170 200 C 350 200, 350 90, 520 90" fill="none" stroke="url(#edge-latent)" stroke-width="2" class="opacity-60" />
-                                <!-- Router -> KSampler (Routed Model API) -->
-                                <path d="M 440 110 C 470 110, 480 60, 520 60" fill="none" stroke="url(#edge-routed)" stroke-width="3" class="opacity-90" />
-
-                                <!-- 流動光點動畫 -->
-                                <circle r="3" fill="#fff" filter="drop-shadow(0 0 4px #f59e0b)">
-                                    <animateMotion dur="2s" repeatCount="indefinite" path="M 170 50 C 230 50, 220 110, 280 110" />
-                                </circle>
-                                <circle r="2.5" fill="#fff" filter="drop-shadow(0 0 4px #ec4899)">
-                                    <animateMotion dur="3s" repeatCount="indefinite" path="M 170 200 C 350 200, 350 90, 520 90" />
-                                </circle>
-                                <!-- Router 到 KSampler 的高頻光束 -->
-                                <circle r="3.5" fill="#fff" filter="drop-shadow(0 0 6px #10b981)">
-                                    <animateMotion dur="1.2s" repeatCount="indefinite" path="M 440 110 C 470 110, 480 60, 520 60" />
-                                </circle>
-                                <circle r="2" fill="#fff" filter="drop-shadow(0 0 4px #10b981)">
-                                    <animateMotion dur="1.2s" begin="0.6s" repeatCount="indefinite" path="M 440 110 C 470 110, 480 60, 520 60" />
-                                </circle>
-                            </svg>
-
-                            <!-- Nodes Layer (Z-index 20) -->
-                            <!-- 以百分比與 transform 進行絕對定位，確保自適應 -->
-                            <div class="absolute inset-0 z-20 md:scale-100 scale-[0.65] origin-top-left md:origin-center">
-                                
-                                <!-- Node 1: Load Checkpoint (左上) -->
-                                <div class="absolute left-[20px] top-[20px] w-36 bg-[#181820] border border-neutral-700/60 rounded-lg shadow-xl flex flex-col text-[10px]">
-                                    <div class="bg-indigo-900/40 px-2.5 py-1.5 rounded-t-lg border-b border-indigo-700/50 flex justify-between items-center text-neutral-200 font-bold">
-                                        <span class="truncate">Load Checkpoint</span>
-                                        <div class="w-1.5 h-1.5 rounded-full bg-indigo-400"></div>
-                                    </div>
-                                    <div class="p-2.5 flex flex-col space-y-3 text-neutral-400 relative">
-                                        <div class="bg-black/50 border border-white/5 rounded px-2 py-1 text-white font-mono text-[9px]">flux1_dev.safetensors</div>
-                                        <!-- Output Ports -->
-                                        <div class="flex justify-end items-center relative"><span class="mr-1">MODEL</span><div class="absolute -right-[15px] w-2.5 h-2.5 bg-amber-500 border border-[#181820] rounded-full z-10"></div></div>
-                                        <div class="flex justify-end items-center relative"><span class="mr-1">CLIP</span><div class="absolute -right-[15px] w-2.5 h-2.5 bg-yellow-500 border border-[#181820] rounded-full z-10"></div></div>
-                                        <div class="flex justify-end items-center relative"><span class="mr-1">VAE</span><div class="absolute -right-[15px] w-2.5 h-2.5 bg-red-500 border border-[#181820] rounded-full z-10"></div></div>
-                                    </div>
-                                </div>
-
-                                <!-- Node 2: Empty Latent Image (左下) -->
-                                <div class="absolute left-[20px] top-[160px] w-36 bg-[#181820] border border-neutral-700/60 rounded-lg shadow-xl flex flex-col text-[10px]">
-                                    <div class="bg-pink-900/30 px-2.5 py-1.5 rounded-t-lg border-b border-pink-700/30 flex justify-between items-center text-neutral-200 font-bold">
-                                        <span class="truncate">Empty Latent</span>
-                                        <div class="w-1.5 h-1.5 rounded-full bg-pink-400"></div>
-                                    </div>
-                                    <div class="p-2.5 flex flex-col space-y-2 text-neutral-400">
-                                        <div class="flex justify-between"><span>width</span><span class="text-white font-mono">1024</span></div>
-                                        <div class="flex justify-between"><span>height</span><span class="text-white font-mono">1024</span></div>
-                                        <div class="flex justify-between"><span>batch_size</span><span class="text-white font-mono">1</span></div>
-                                        <!-- Output Port -->
-                                        <div class="flex justify-end items-center relative mt-2 pt-2 border-t border-white/5"><span class="mr-1">LATENT</span><div class="absolute -right-[15px] w-2.5 h-2.5 bg-pink-500 border border-[#181820] rounded-full z-10"></div></div>
-                                    </div>
-                                </div>
-
-                                <!-- Node 3: Morsinna Router (正中核心) -->
-                                <div class="absolute left-[280px] top-[50px] w-40 bg-[#0c0a1a] border border-indigo-500/50 rounded-lg shadow-[0_0_30px_rgba(79,70,229,0.15)] flex flex-col text-[10px] transform hover:-translate-y-1 transition duration-300">
-                                    <div class="bg-gradient-to-r from-indigo-900 to-purple-900 px-2.5 py-1.5 rounded-t-lg border-b border-indigo-500/50 flex justify-between items-center text-white font-bold relative overflow-hidden">
-                                        <!-- 發光掃光特效 -->
-                                        <div class="absolute inset-0 w-[200%] h-full bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full animate-[scroll-right_3s_infinite]"></div>
-                                        <span class="flex items-center"><svg class="w-3 h-3 mr-1" fill="currentColor" viewBox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>Morsinna Router</span>
-                                        <div class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></div>
-                                    </div>
-                                    <div class="p-2.5 flex flex-col space-y-2.5 text-neutral-400 relative">
-                                        <!-- Input Port -->
-                                        <div class="flex items-center relative"><div class="absolute -left-[15px] w-2.5 h-2.5 bg-amber-500 border border-[#0c0a1a] rounded-full z-10"></div><span class="ml-1">model_in</span></div>
-                                        
-                                        <!-- 控制面板 -->
-                                        <div class="bg-black/60 rounded border border-indigo-500/20 p-2 space-y-1.5">
-                                            <div class="flex justify-between items-center">
-                                                <span>api_key</span>
-                                                <span class="text-white font-mono text-[8px] bg-white/10 px-1 rounded">ms_live_***</span>
-                                            </div>
-                                            <div class="flex justify-between items-center">
-                                                <span>strategy</span>
-                                                <span class="text-pink-400 font-bold">Cost-Optimal</span>
-                                            </div>
-                                        </div>
-
-                                        <!-- 狀態儀表 -->
-                                        <div class="flex justify-between items-center pt-1">
-                                            <span class="text-[8px] text-indigo-300">Auto-Failover Active</span>
-                                            <span class="text-[8px] font-mono text-green-400">Save 45%</span>
-                                        </div>
-
-                                        <!-- Output Port -->
-                                        <div class="flex justify-end items-center relative mt-1 pt-2 border-t border-white/10"><span class="mr-1 text-white font-semibold">ROUTED_API</span><div class="absolute -right-[15px] w-3 h-3 bg-emerald-500 border-2 border-white rounded-full z-10 shadow-[0_0_10px_rgba(16,185,129,0.8)]"></div></div>
-                                    </div>
-                                </div>
-
-                                <!-- Node 4: KSampler (右側) -->
-                                <div class="absolute left-[520px] top-[20px] w-48 bg-[#181820] border border-neutral-700/60 rounded-lg shadow-xl flex flex-col text-[10px]">
-                                    <div class="bg-neutral-800 px-2.5 py-1.5 rounded-t-lg border-b border-neutral-700 flex justify-between items-center text-neutral-200 font-bold">
-                                        <span>KSampler (Preview)</span>
-                                        <div class="w-1.5 h-1.5 rounded-full bg-neutral-500"></div>
-                                    </div>
-                                    <div class="p-2.5 flex flex-col space-y-1.5 text-neutral-400 relative">
-                                        <!-- Input Ports -->
-                                        <div class="flex items-center relative"><div class="absolute -left-[15px] w-2.5 h-2.5 bg-emerald-500 border border-[#181820] rounded-full z-10"></div><span class="ml-1 text-emerald-400 font-semibold">model</span></div>
-                                        <div class="flex items-center relative"><div class="absolute -left-[15px] w-2.5 h-2.5 bg-yellow-500 border border-[#181820] rounded-full z-10"></div><span class="ml-1">positive (CLIP)</span></div>
-                                        <div class="flex items-center relative"><div class="absolute -left-[15px] w-2.5 h-2.5 bg-red-500 border border-[#181820] rounded-full z-10"></div><span class="ml-1">negative (CLIP)</span></div>
-                                        <div class="flex items-center relative"><div class="absolute -left-[15px] w-2.5 h-2.5 bg-pink-500 border border-[#181820] rounded-full z-10"></div><span class="ml-1">latent_image</span></div>
-                                        
-                                        <!-- 參數 -->
-                                        <div class="flex justify-between mt-2 pt-2 border-t border-white/5"><span>steps</span><span class="text-white">20</span></div>
-                                        <div class="flex justify-between"><span>cfg</span><span class="text-white">8.0</span></div>
-
-                                        <!-- 圖片預覽區塊 (Interactive) -->
-                                        <div onclick="openImageDetailModal()" class="mt-2.5 border border-white/10 rounded-md overflow-hidden relative group aspect-square cursor-pointer" title="Click to view details & workflow">
-                                            <!-- 生成中底底圖 -->
-                                            <div class="absolute inset-0 bg-gradient-to-tr from-indigo-950/80 to-purple-950/80 animate-pulse flex flex-col items-center justify-center">
-                                                <svg class="w-6 h-6 text-indigo-400 animate-spin mb-1" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
-                                                <span class="text-[9px] text-indigo-300 font-mono">14 / 20 steps</span>
-                                                <!-- 進度條 -->
-                                                <div class="w-2/3 h-1 bg-black/50 rounded-full mt-2 overflow-hidden"><div class="h-full bg-indigo-500 w-[70%]"></div></div>
-                                            </div>
-                                            <!-- 模擬生成完畢圖片 (Hover Reveal) -->
-                                            <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=400&auto=format&fit=crop')] bg-cover bg-center opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                                                <div class="absolute inset-0 bg-black/40 flex flex-col items-center justify-center backdrop-blur-[1px] opacity-0 group-hover:opacity-100 transition-all">
-                                                    <span class="bg-indigo-600 text-white text-[9px] font-bold px-2 py-1 rounded">View Final Image</span>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- 底部狀態列 -->
-                        <div class="relative z-20 flex justify-between items-center text-[10px] text-neutral-400 border-t border-white/5 pt-3 mt-4 px-2">
-                            <div class="flex items-center space-x-4">
-                                <span class="flex items-center"><svg class="w-3 h-3 mr-1 text-neutral-500" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg> Execution: Running</span>
-                                <span class="hidden md:inline-block text-indigo-400 font-mono">Cost: $0.0016 / req</span>
-                            </div>
-                            <div class="flex items-center space-x-2 bg-white/5 rounded-full px-2 py-1">
-                                <svg class="w-3 h-3 text-neutral-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
-                                <span>100%</span>
-                            </div>
-                        </div>
-
+                    <div class="relative bg-[#0b0b12] border border-white/10 rounded-2xl p-4 shadow-2xl overflow-hidden aspect-[4/3] md:aspect-[16/10] flex items-center justify-center">
+                        <video controls class="w-full h-full object-cover rounded-xl" playsinline>
+                            <source src="pic/comfyui.webm" type="video/webm">
+                            您的瀏覽器不支援影片播放。
+                        </video>
                     </div>
                 </div>
 
@@ -1010,20 +825,6 @@
                 'node-status-conn': 'Morsinna 實時橋接器已就緒',
                 'node-status-save': '節省 45%',
                 
-                // Real LLM Sandbox
-                'sandbox-badge': '✨ Gemini 驅動沙盒',
-                'sandbox-title': '✨ 智慧路由與 Prompt 成本優化器',
-                'sandbox-desc': '輸入您想發送給 AI Agent 的任務 Prompt，讓我們強大的 ✨ Gemini 模型即時為您分析複雜度、優化 Prompt（精簡 Token）並自動推薦最省錢的路由路徑！',
-                'sandbox-prompt-label': '您的 Agent 任務 Prompt',
-                'sandbox-quick-prompts': '快速試用預設場景：',
-                'sandbox-btn': '✨ 智慧分析與路由',
-                'sandbox-save-label': '節省',
-                'sandbox-recommend': '推薦模型檔次',
-                'sandbox-ready-status': '隨時待命，即時優化',
-                'sandbox-result-opt': '優化後的 Prompt (更省 Token)',
-                'sandbox-result-reason': '智慧路由決策分析',
-                'sandbox-copy': '複製',
-
                 // Footer
                 'footer-title': '準備好優化您的 AI 投資報酬率了嗎？',
                 'footer-desc': '<span class="text-white font-semibold">Morsinna (模型仔)</span> 助您跳過繁瑣的模型適配，實現 <strong class="text-white">Scale more, cost less</strong> 的開發理想。',
@@ -1125,20 +926,6 @@
                 'node-status-conn': 'Morsinna 实时桥接器已就绪',
                 'node-status-save': '节省 45%',
                 
-                // Real LLM Sandbox
-                'sandbox-badge': '✨ Gemini 驱动沙盒',
-                'sandbox-title': '✨ 智慧路由与 Prompt 成本优化器',
-                'sandbox-desc': '输入您想发送给 AI Agent 的任务 Prompt，让我们强大的 ✨ Gemini 模型即时为您分析复杂度、优化 Prompt（精简 Token）并自动推荐最省钱的路由路径！',
-                'sandbox-prompt-label': '您的 Agent 任务 Prompt',
-                'sandbox-quick-prompts': '快速试用预设场景：',
-                'sandbox-btn': '✨ 智慧分析与路由',
-                'sandbox-save-label': '节省',
-                'sandbox-recommend': '推荐模型档次',
-                'sandbox-ready-status': '随时待命，即时优化',
-                'sandbox-result-opt': '优化后的 Prompt (更省 Token)',
-                'sandbox-result-reason': '智慧路由决策分析',
-                'sandbox-copy': '复制',
-
                 // Footer
                 'footer-title': '准备好优化您的 AI 投资报酬率了吗？',
                 'footer-desc': '<span class="text-white font-semibold">Morsinna (模型仔)</span> 助您跳过繁琐的模型适配，实现 <strong class="text-white">Scale more, cost less</strong> 的开发理想。',
@@ -1239,20 +1026,6 @@
                 'node-generated-text': 'Flux.1 Masterpiece',
                 'node-status-conn': 'Morsinna Live Bridge Connected',
                 'node-status-save': 'Saved 45%',
-                
-                // Real LLM Sandbox
-                'sandbox-badge': '✨ Gemini-Powered Sandbox',
-                'sandbox-title': '✨ Smart Router & Prompt Cost Optimizer',
-                'sandbox-desc': 'Enter any task prompt you plan to send to your AI Agents. Our real-time ✨ Gemini model will analyze complexity, compress the prompt to save tokens, and dynamically route it over the most cost-effective path!',
-                'sandbox-prompt-label': 'Your Agent Task Prompt',
-                'sandbox-quick-prompts': 'Try preconfigured presets:',
-                'sandbox-btn': '✨ Optimize & Router API',
-                'sandbox-save-label': 'SAVE',
-                'sandbox-recommend': 'RECOMMENDED MODEL TIER',
-                'sandbox-ready-status': 'Standing by, ready to optimize',
-                'sandbox-result-opt': 'Optimized Prompt (Token Efficient)',
-                'sandbox-result-reason': 'Intelligent Routing & Decision Log',
-                'sandbox-copy': 'Copy',
 
                 // Footer
                 'footer-title': 'Ready to Optimize Your AI ROI?',
@@ -1380,13 +1153,6 @@
             3: "請幫我用 TypeScript 寫一個高併發環境下的 Redis 分散式鎖，要包含租約過期自動續期（看門狗機制）與故障自癒的可重入鎖實作程式碼，程式碼中需要包含詳盡的註釋與防死鎖邏輯說明。"
         };
 
-        function setSandboxPrompt(id) {
-            const textarea = document.getElementById('sandbox-input');
-            if (presetPrompts[id]) {
-                textarea.value = presetPrompts[id];
-            }
-        }
-
         // 執行真機 API 請求（支援指數型退避重試）
         async function callGeminiAPI(promptText) {
             const apiKey = ""; // 執行環境會在運行時自動注入 API Key，此處請留空
@@ -1436,7 +1202,7 @@
         }
 
         async function runPromptOptimization() {
-            const inputVal = document.getElementById('sandbox-input').value.trim();
+            const inputVal = document.getElementById('sandbox-input-prompt').value.trim();
             const currentLang = getCurrentLang();
             
             if (!inputVal) {
@@ -1447,17 +1213,17 @@
             }
 
             // 更新 UI 狀態至 Loading
-            const btnSubmit = document.getElementById('sandbox-btn-submit');
+            const btnSubmit = document.querySelector('button[onclick="analyzePrompt()"]');
             const iconReady = document.getElementById('sandbox-btn-icon-ready');
             const iconLoading = document.getElementById('sandbox-btn-icon-loading');
             const btnText = document.getElementById('sandbox-btn-text');
-            const routerStatus = document.getElementById('sandbox-router-status');
+            const status = document.getElementById('sandbox-status');
 
-            btnSubmit.disabled = true;
-            iconReady.classList.add('hidden');
-            iconLoading.classList.remove('hidden');
-            btnText.innerText = currentLang === 'EN' ? "Optimizing..." : "正在分析與路由中...";
-            routerStatus.innerText = currentLang === 'EN' ? "Routing on-flight..." : "正在即時調度安全鏈路...";
+            if (btnSubmit) btnSubmit.disabled = true;
+            if (iconReady) iconReady.classList.add('hidden');
+            if (iconLoading) iconLoading.classList.remove('hidden');
+            if (btnText) btnText.innerText = currentLang === 'EN' ? "Optimizing..." : "正在分析與路由中...";
+            if (status) status.innerText = currentLang === 'EN' ? "Routing on-flight..." : "正在即時調度安全鏈路...";
 
             try {
                 // 呼叫 Gemini 進行優化與決策
@@ -1483,20 +1249,20 @@
                 const successTitle = currentLang === 'EN' ? "Routing Complete" : "智慧路由已完成";
                 const successDesc = currentLang === 'EN' ? "Prompt compressed and cost-optimized successfully!" : "Prompt 特徵淬煉完畢，已為您極小化調用代價！";
                 showToast(successTitle, successDesc, 'success');
-                routerStatus.innerText = currentLang === 'EN' ? "Successfully optimized" : "路由優化已成功套用";
+                if (status) status.innerText = currentLang === 'EN' ? "Successfully optimized" : "路由優化已成功套用";
 
             } catch (error) {
                 // 例外降級處理
                 const errorTitle = currentLang === 'EN' ? "Optimization Error" : "優化失敗";
                 const errorDesc = currentLang === 'EN' ? "Gemini is currently busy. Please try again later." : "無法建立與 Gemini 的安全通訊，請稍後重試。";
                 showToast(errorTitle, errorDesc, 'error');
-                routerStatus.innerText = currentLang === 'EN' ? "Connection Timeout" : "連線逾時，智慧備援已啟動";
+                if (status) status.innerText = currentLang === 'EN' ? "Connection Timeout" : "連線逾時，智慧備援已啟動";
             } finally {
                 // 恢復按鈕狀態
-                btnSubmit.disabled = false;
-                iconReady.classList.remove('hidden');
-                iconLoading.classList.add('hidden');
-                btnText.innerText = translations[currentLang]['sandbox-btn'];
+                if (btnSubmit) btnSubmit.disabled = false;
+                if (iconReady) iconReady.classList.remove('hidden');
+                if (iconLoading) iconLoading.classList.add('hidden');
+                if (btnText) btnText.innerText = translations[currentLang]['sandbox-btn'];
             }
         }
 
@@ -1508,6 +1274,99 @@
             const title = currentLang === 'EN' ? "Copied" : "已複製";
             const desc = currentLang === 'EN' ? "Optimized prompt copied to clipboard!" : "優化後的 Prompt 已複製至剪貼簿！";
             showToast(title, desc, 'success');
+        }
+
+        // Sandbox: Quick Prompt Templates
+        const promptTemplates = {
+            complex: '分析我們公司過去5年的銷售數據，識別主要趨勢和模式，並預測未來12個月的銷售表現。需要考慮季節性、市場變化和競爭對手動態等因素。',
+            simple: '從以下文本中提取所有人名和地點：今天John和Mary去了Paris和London旅遊。',
+            translation: '將以下英文內容翻譯成繁體中文，保持原文風格和含義：The rapid advancement of artificial intelligence is reshaping industries and society.',
+            code: '用Python寫一個函數，計算一個給定整數的所有質因子。函數應該返回一個質因子列表，並處理邊界情況。'
+        };
+
+        function setSandboxPrompt(id) {
+            const inputBox = document.getElementById('sandbox-input-prompt');
+            const template = promptTemplates[id];
+            if (template) {
+                inputBox.value = template;
+                inputBox.focus();
+                showToast('已載入', '快速場景已填入', 'success');
+            }
+        }
+
+        // Sandbox: Analyze Prompt
+        async function analyzePrompt() {
+            const inputPrompt = document.getElementById('sandbox-input-prompt').value.trim();
+
+            if (!inputPrompt) {
+                showToast('輸入為空', '請輸入您的 Prompt', 'error');
+                return;
+            }
+
+            // Disable button and show loading
+            const btnSubmit = document.querySelector('button[onclick="analyzePrompt()"]');
+            const iconReady = document.getElementById('sandbox-btn-icon-ready');
+            const iconLoading = document.getElementById('sandbox-btn-icon-loading');
+            const btnText = document.getElementById('sandbox-btn-text');
+            const status = document.getElementById('sandbox-status');
+
+            btnSubmit.disabled = true;
+            iconReady.classList.add('hidden');
+            iconLoading.classList.remove('hidden');
+            btnText.textContent = 'analysing...';
+            status.textContent = '正在分析中...';
+
+            try {
+                // Simulate API call with timeout
+                await new Promise(resolve => setTimeout(resolve, 1500));
+
+                // Mock result based on input length (simulate analysis)
+                const inputLength = inputPrompt.length;
+                const savingPercent = Math.min(Math.max(Math.floor(inputLength / 10), 15), 85);
+
+                // Determine model tier
+                let recommendedTier = 'Fast Model (e.g., GPT-4 Mini)';
+                if (inputLength > 1000) {
+                    recommendedTier = 'Premium Model (e.g., Claude Opus)';
+                } else if (inputLength > 500) {
+                    recommendedTier = 'Mid-tier Model (e.g., Gemini Pro)';
+                }
+
+                // Create optimized prompt (simulate token compression)
+                const optimizedPrompt = inputPrompt.split(' ').slice(0, Math.max(Math.floor(inputPrompt.split(' ').length * 0.6), 5)).join(' ') + '...';
+
+                // Create routing reason
+                const routingReason = `系統分析表明該任務的語意複雜度為中等水平，主要涉及${inputLength > 500 ? '多層次' : '單層'}推理。建議採用成本優先策略，使用${recommendedTier}可節省${savingPercent}%的Token成本，同時保持高質量輸出。`;
+
+                // Update UI
+                const savingsCircle = document.getElementById('sandbox-savings-circle');
+                const savingsPercent = document.getElementById('sandbox-savings-percent');
+                const recommendTier = document.getElementById('sandbox-recommend-tier');
+                const optimizedBox = document.getElementById('sandbox-optimized-box');
+                const reasonBox = document.getElementById('sandbox-reason-box');
+
+                const percent = Math.min(Math.max(savingPercent, 10), 95);
+                const offset = 251.2 - (251.2 * percent) / 100;
+
+                savingsCircle.style.strokeDashoffset = offset;
+                savingsPercent.innerText = `${percent}%`;
+                recommendTier.innerText = recommendedTier;
+                optimizedBox.innerText = optimizedPrompt;
+                reasonBox.innerText = routingReason;
+
+                // Show success
+                showToast('分析完成', 'Prompt 優化已完成！', 'success');
+                status.textContent = '路由優化已成功套用';
+
+            } catch (error) {
+                showToast('分析失敗', '無法連接服務，請稍後重試', 'error');
+                status.textContent = '連線失敗，請重試';
+            } finally {
+                btnSubmit.disabled = false;
+                iconReady.classList.remove('hidden');
+                iconLoading.classList.add('hidden');
+                btnText.textContent = '✨ 智慧分析與路由';
+            }
         }
 
         // 網頁載入完畢預設初始化為繁體中文
