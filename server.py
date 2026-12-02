@@ -165,12 +165,12 @@ def print_test_urls():
 
 def start_server():
     """啟動 HTTP 伺服器"""
-    # 改變到靜態檔案目錄
-    os.chdir(STATIC_DIR)
-
     # 檢查檔案完整性
     if not check_static_files():
         print("\n⚠️  部分檔案缺失，但伺服器會嘗試啟動...")
+
+    # 改變到靜態檔案目錄
+    os.chdir(STATIC_DIR)
 
     # 列印標題
     print_header()
@@ -214,6 +214,8 @@ def start_server():
 def main():
     """主函數"""
     import argparse
+
+    sys.stdout.reconfigure(errors="replace")
 
     global PORT
 
