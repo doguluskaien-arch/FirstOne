@@ -106,7 +106,7 @@ static-baosoup/
 
 ### GitHub Pages 部署
 
-此專案透過 `.github/workflows/deploy-pages.yml` 將 `static/` 發布到 GitHub Pages。
+此專案透過 `.github/workflows/deploy-pages.yml` 將 `static/` 發布到 GitHub Pages，並依照 Pages 的 base path 處理資源與頁面連結。
 
 首次設定時，請在 repository 的 **Settings → Pages → Build and deployment** 將 **Source** 設為 **GitHub Actions**。之後推送到 `main` 會自動部署；也可以在 **Actions** 手動執行部署工作流程。
 
