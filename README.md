@@ -104,6 +104,14 @@ static-baosoup/
 
 ## 🚢 部署
 
+### GitHub Pages 部署
+
+此專案透過 `.github/workflows/deploy-pages.yml` 將 `static/` 發布到 GitHub Pages。
+
+首次設定時，請在 repository 的 **Settings → Pages → Build and deployment** 將 **Source** 設為 **GitHub Actions**。之後推送到 `main` 會自動部署；也可以在 **Actions** 手動執行部署工作流程。
+
+若要使用自訂網域，還需在 Pages 設定網域，並將 DNS 指向 GitHub Pages。
+
 ### AWS S3 + CloudFront 部署
 
 1. **上傳靜態檔案到 S3**
