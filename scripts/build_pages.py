@@ -14,7 +14,10 @@ OUT_DIR = ROOT / "site"
 EXCLUDED_DIRS = {"800"}
 EXCLUDED_REL_FILES = {
     Path("home/comp15.mp4"),
+    Path("home/comp15.m3u8"),
     Path("home/comp16.mp4"),
+    Path("home/comp16.m3u8"),
+    Path("home/comp16_h264.m3u8"),
 }
 
 SPA_SUBPAGES = [
@@ -31,6 +34,16 @@ SPA_SUBPAGES = [
 ]
 
 
+def is_excluded_file(rel_file: Path) -> bool:
+    if rel_file in EXCLUDED_REL_FILES:
+        return True
+    if rel_file.parent == Path("home") and rel_file.name.startswith("comp16_h264_") and rel_file.suffix == ".ts":
+        return True
+    if rel_file.parent == Path("genesis") and rel_file.suffix.lower() == ".png":
+        return True
+    return False
+
+
 def copy_website(src: Path, dst: Path) -> None:
     for root, dirs, files in os.walk(src):
         rel_root = Path(root).relative_to(src)
@@ -40,7 +53,7 @@ def copy_website(src: Path, dst: Path) -> None:
         target_dir.mkdir(parents=True, exist_ok=True)
         for filename in files:
             rel_file = rel_root / filename
-            if rel_file in EXCLUDED_REL_FILES:
+            if is_excluded_file(rel_file):
                 continue
             shutil.copy2(Path(root) / filename, target_dir / filename)
 
@@ -88,6 +101,10 @@ def patch_main_js(js: str, wos_base: str) -> str:
         ('"/home/comp15_h264.m3u8"', f'"{wos_base}/home/comp15_h264.m3u8"'),
         ('"/200/api/merkle-proof/"', f'"{wos_base}/200/api/merkle-proof/"'),
         ('"/genesis/"', f'"{wos_base}/genesis/"'),
+        (
+            'concat("skuld"===n||"genesis"===n||"mock"===n?o:r,".png")',
+            'concat("skuld"===n||"genesis"===n||"mock"===n?o:r,".webp")',
+        ),
         ('"/skuld/', f'"{wos_base}/skuld/'),
         ('"/api/settings.json"', f'"{wos_base}/api/settings.json"'),
         ('href:"/"', f'href:"{wos_base}/"'),
