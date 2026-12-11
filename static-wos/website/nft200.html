@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta property="og:title" content="World of Slaves - NFT 200"/>
+    <meta property="og:description" content="World of Slaves GameFi Website - NFT Collection"/>
+    <meta property="og:image" content="/static/media/200nft_web-theme.9b5b8e1ee06362a47b82.png"/>
+    <meta property="og:image:type" content="image/png"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:url" content="/nft200.html"/>
+    
+    <link rel="icon" href="/favicon.ico?v=3"/>
+    <link rel="shortcut icon" href="/logo192.png"/>
+    
+    <!-- Local Google Fonts - self-hosted -->
+    <style>
+        @font-face {
+            font-family: 'Roboto';
+            src: url('/fonts/roboto/v49_KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2') format('woff2');
+            font-weight: 300;
+            font-style: normal;
+        }
+        @font-face {
+            font-family: 'Roboto';
+            src: url('/fonts/roboto/v49_KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMaxKUBHMdazTgWw.woff2') format('woff2');
+            font-weight: 400;
+            font-style: normal;
+        }
+    </style>
+    
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <meta name="theme-color" content="#000000"/>
+    <meta name="description" content="World of Slaves GameFi Website - NFT Collection"/>
+    <link rel="apple-touch-icon" href="/logo192.png"/>
+    <link rel="manifest" href="/manifest.json"/>
+    
+    <title>World of Slaves - NFT 200</title>
+    
+    <!-- External CSS - downloaded locally -->
+    <link href="/static/css/main.237a84b3.css" rel="stylesheet">
+    
+    <!-- Custom modifications stylesheet -->
+    <style>
+        .disabled-btn {
+            opacity: 0.5 !important;
+            cursor: not-allowed !important;
+            pointer-events: none !important;
+            text-decoration: line-through !important;
+        }
+        
+        /* Additional styling for disabled login buttons */
+        .disabled-btn:hover {
+            background-color: inherit !important;
+            color: inherit !important;
+        }
+    </style>
+</head>
+<body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    
+    <!-- Custom Script to disable download button -->
+    <script>
+        // 在 React 應用加載後禁用下載按鈕
+        document.addEventListener('DOMContentLoaded', function() {
+            setTimeout(function() {
+                // 尋找下載按鈕並禁用它
+                const downloadLinks = document.querySelectorAll('a[href*="files.worldofslaves.io"]');
+                downloadLinks.forEach(link => {
+                    // 禁用鏈接
+                    link.style.pointerEvents = 'none';
+                    link.style.opacity = '0.5';
+                    link.setAttribute('disabled', 'disabled');
+                    link.classList.add('disabled-btn');
+                    
+                    // 添加點擊防止
+                    link.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                    }, true);
+                    
+                    // 修改外觀以顯示禁用狀態
+                    link.style.cursor = 'not-allowed';
+                    link.style.textDecoration = 'line-through';
+                });
+                
+                // 也嘗試找到按鈕元素
+                const downloadButtons = Array.from(document.querySelectorAll('button, a, [role="button"]'))
+                    .filter(el => el.textContent && el.textContent.includes('下載'));
+                
+                downloadButtons.forEach(btn => {
+                    btn.style.pointerEvents = 'none';
+                    btn.style.opacity = '0.5';
+                    btn.setAttribute('disabled', 'disabled');
+                    btn.classList.add('disabled-btn');
+                    btn.style.cursor = 'not-allowed';
+                    btn.style.textDecoration = 'line-through';
+                });
+            }, 1000); // 延遲 1 秒以確保 React 應用已加載
+        });
+    </script>
+    
+    <!-- Custom modifications script -->
+    <script src="/static/js/custom-modifications.js" defer></script>
+    
+    <!-- External Scripts - downloaded locally -->
+    <script defer src="/static/js/main.547d2973.js"></script>
+</body>
+</html>

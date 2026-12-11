@@ -1,0 +1,16 @@
+{
+  "code": 0,
+  "message": "OK",
+  "mock_support": 0,
+  "domain": "eir.4649.tw",
+  "chainId": 56,
+  "skuld": "https://worldofslaves.io",
+  "abi": [],
+  "tokenAddress": "0x0f01f6fD6b2D9C9349cE6636Ccf19E1526E5872b",
+  "usdtAddress": "0x9F5b4D65Ed7Af3049d67393aE647685FC90982cd",
+  "poolAddress": "0x54C79Da095282c64168376D84848453E4957DbfB",
+  "withdrawAddress": "0xF4d6219DC46c25be914Ae901d96089220CBD9B63",
+  "depositAddress": "0x36105fD3736b8f080F1D42E57D34F512839c89cc",
+  "nftAddress": "0x779EAEa61824C94980D3A1b2c3C2E0c402afe350",
+  "redeemAddress": "0x65890316E29cA46D3FfD9B221803F6A6C31ee117"
+}

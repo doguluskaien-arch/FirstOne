@@ -26,23 +26,31 @@ env/
 ENV/
 .venv
 
-# IDE
+# IDE / OS
 .vscode/
 .idea/
 *.swp
 *.swo
 *~
 .DS_Store
+Thumbs.db
 
-# Project specific
+# Local Pages build output
+site/
+
+# Logs / archives
 deploy_log.txt
 *.tar.gz
 *.zip
+*.log
 
 # AWS
 aws_config.json
 cloudfront-distribution.json
 bucket-policy.json
 
-# Logs
-*.log
+# Oversized static-wos assets (exceed GitHub 100MB file / Pages 1GB site limits)
+# Frontend plays HLS streams (comp15_h264.m3u8 + .ts) and does not reference 800/
+static-wos/website/800/
+static-wos/website/home/comp15.mp4
+static-wos/website/home/comp16.mp4

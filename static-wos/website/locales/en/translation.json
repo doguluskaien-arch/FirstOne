@@ -1,0 +1,1162 @@
+{
+  "useViews": {
+    "home": {
+      "n": "Home"
+    },
+    "logs": {
+      "n": "Record"
+    },
+    "muinfo": {
+      "n": "Mock User Info"
+    },
+    "buyog": {
+      "n": "Buy WOSC"
+    },
+    "buyogusdt": {
+      "n": "Buy WOSC"
+    },
+    "deposit": {
+      "n": "Deposit"
+    },
+    "withdraw": {
+      "n": "Withdraw"
+    },
+    "nftmarket": {
+      "n": "NFT Market",
+      "e": "NFT Market"
+    },
+    "nftredeem": {
+      "n": "Redeem",
+      "e": "Redeem Vouchers"
+    },
+    "assets": {
+      "n": "Assets"
+    },
+    "test": {
+      "n": "Test"
+    },
+    "history": {
+      "n": "History"
+    },
+    "myauction": {
+      "n": "MyAuction"
+    },
+    "mailbox": {
+      "n": "Mailbox"
+    },
+    "inventory": {
+      "n": "Inventory"
+    },
+    "collaboration": {
+      "n": "Collaboration"
+    },
+    "careers": {
+      "n": "Careers"
+    },
+    "shop": {
+      "n": "Shop"
+    },
+    "market": {
+      "n": "Market"
+    },
+    "search": {
+      "n": "Search Result"
+    },
+    "userinfo": {
+      "n": "UserInfo"
+    },
+    "nft": {
+      "n": "NFTs"
+    },
+    "mnft": {
+      "n": "NFT Assets"
+    },
+    "campaign": {
+      "n": "Campaign"
+    },
+    "signup": {
+      "n": "Signup"
+    },
+    "userverify": {
+      "n": "User Verify"
+    },
+    "login": {
+      "n": "Login"
+    },
+    "forgotpassword": {
+      "n": "Forgot Password"
+    },
+    "resetpassword": {
+      "n": "New Password"
+    },
+    "changepassword": {
+      "n": "Change Password"
+    },
+    "tutorial": {
+      "n": "Tutorial"
+    },
+    "download": {
+      "n": "Download"
+    },
+    "whitepaper": {
+      "n": "Whitepaper"
+    },
+    "userprofile": {
+      "n": "User Profile"
+    },
+    "userstaking": {
+      "n": "User Staking"
+    },
+    "campaign2304": {
+      "n": "Freemint"
+    },
+    "campaign_nft200": {
+      "n": "NFT200"
+    },
+    "campaignlist": {
+      "n": "Campaigns"
+    }
+  },
+  "HomeMain": {
+    "logo_set": "Next Generation of BlockChain GameFi",
+    "buy_slaves_assets_text": {
+      "part1": "Buy Slave Assets and Play to Earn Crypto Profits Exclusively",
+      "part2": "The Game has a High Degree of Freedom, Dominate the New World",
+      "part3": "Extremely Exciting AAA Game Quality Experience"
+    },
+    "join_us": "Join Us"
+  },
+  "HomeInfo": {
+    "subscribe_title": "Follow Us On",
+    "subscribe_mail_label": "Email*",
+    "subscribe_submit": "Submit",
+    "freemint_button": "Go to Freemint",
+    "nft200_button": "Minting Event"
+  },
+  "HomeBuy": {
+    "title": "This Is The Way",
+    "description": "This is where it all starts, buy your own slave assets, use the three major achievement system to make slaves earn money for you and play games freely",
+    "actions": {
+      "service": "SERVICE",
+      "buy_slaves": "BUY SLAVES",
+      "training": "TRAINING"
+    }
+  },
+  "HomeBe": {
+    "title": "You Can Be The One",
+    "block1": {
+      "title": "Command your servants, Unleash their full potential",
+      "description": "Combined with the complete GameFi platform functions, let the savvy you invest your profits in special assets."
+    },
+    "block2": {
+      "title": "Train your slaves to satisfy your needs",
+      "description": "Experience an irresistible training journey that unleashes your intense desire for control."
+    },
+    "block3": {
+      "title": "Tailored exceptional experience to suit your preferences",
+      "description": "It's not just a simple erotic game, but also offers up to 4DX immersive experience services tailored to different plans."
+    }
+  },
+  "HomeHouse": {
+    "title": "We Take Pride in Our Numbers",
+    "block1": {
+      "title": "Number of Citizens",
+      "value": "15K"
+    },
+    "block2": {
+      "title": "Number of Slaves",
+      "value": "235K"
+    },
+    "block3": {
+      "title": "Dead Slaves",
+      "value": "513K"
+    },
+    "block4": {
+      "title": "Slaves Sexed",
+      "value": "25M"
+    },
+    "block5": {
+      "title": "WOSC Reward",
+      "value": "597M"
+    },
+    "description": "As a slave trader in ancient Rome, you own a magnificent and luxurious estate. Utilize your slaves to satisfy the primal desires of your customers, and expand your business empire after making profits. Through clever strategic planning, you can develop more business opportunities and enjoy extraordinary sensual experiences along the way."
+  },
+  "HomeGetstart": {
+    "description": "Sophisticated art techniques make you feel like you are in real ancient Rome, where slaves will earn money for you to entertain guests in the room.",
+    "marketplace_button": "Marketplace"
+  },
+  "HomeNFT": {
+    "title": "Use your charisma, Conquer your slave",
+    "description": "The biggest fun of the game is that you are the master of the slave and have all his rights Players can expand the game content by purchasing rich NFT props for adventure and management",
+    "image_cover_message": "Dominus~Take Me Home ❤️",
+    "marketplace_button": "Marketplace"
+  },
+  "HomeVRExperience": {
+    "title": "Immersive Control Experience",
+    "description": {
+      "part1": "What do you want to do with this sexy slave?",
+      "part2": "You can play whatever you want!"
+    },
+    "button1": "A1",
+    "button2": "A2",
+    "button3": "A3",
+    "button4": "A4"
+  },
+  "HomeRoadmap": {
+    "title": "ROADMAP",
+    "block1": {
+      "title": "2023 Q3",
+      "description": {
+        "part1": "Publish World of Slaves on Polygon Slave",
+        "part2": "World 1st Airdrop : Gladiators will be rewarded to NFT holders",
+        "part3": "ERC-20 governance tokens :  $WOSC ICO preparation",
+        "part4": "GameFi project preparation"
+      }
+    },
+    "block2": {
+      "title": "2023 Q4",
+      "description": {
+        "part1": "$WOSC official ICO and $WOSC staking pool",
+        "part2": "Provide liquidity pool on Uniswap for $WOSC-$USDT",
+        "part3": "Sneak Peak on our GameFi infrastructure and environment Open World of Slaves NFT marketplace",
+        "part4": "Open World of Slaves NFT staking"
+      }
+    },
+    "block3": {
+      "title": "2024 Q1",
+      "description": {
+        "part1": "Publish World of Slaves special room NFT",
+        "part2": "Publish World of Slaves GameFi Alpha Testing",
+        "part3": "$WOSC gets DAO governance function",
+        "part4": ""
+      }
+    },
+    "block4": {
+      "title": "2024 Q2",
+      "description": {
+        "part1": "Beta version open for users",
+        "part2": "Official website go live",
+        "part3": "",
+        "part4": ""
+      }
+    },
+    "section1": {
+      "title": "Trial / Community / Free Mint / Exhibition / Public Sale",
+      "content": {
+        "block1": {
+          "title": "Slave Training",
+          "text": "First wave interactive visual novel slave training content trial experience, including six characters."
+        },
+        "block2": {
+          "title": "Lustful Community",
+          "text": "The wildest adult community is online, offering monthly airdrops, adult gifts, and more."
+        },
+        "block3": {
+          "title": "Free Mint",
+          "text": "\"Be Gentle 800\" NFT Free Mint Community Event, participate to get unique avatar NFT."
+        },
+        "block4": {
+          "title": "Offline Exhibition",
+          "text": "AGA for Taiwan Adult Animation Exhibition, a large-scale offline exhibition and booth for member gathering on 5/13-14."
+        },
+        "block5": {
+          "title": "Slave Universe",
+          "text": "VR experience version of the adult slave training world released, a first-person erotic experience."
+        },
+        "block6": {
+          "title": "Public Sale",
+          "text": "First wave of Slave NFTs launched for sale, with a limited edition of 200 VIP rare pieces available."
+        }
+      }
+    },
+    "section2": {
+      "title": "Cross-border Cooperation / Initial Testing / Token Issuance",
+      "content": {
+        "block1": {
+          "title": "Marketplace",
+          "text": "Marketplace is launched."
+        },
+        "block2": {
+          "title": "Cross-border Cooperation",
+          "text": "Global's sexiest DAO organization cooperation plan."
+        },
+        "block3": {
+          "title": "Real People Entering",
+          "text": "Cross-border cooperation with real sexy cosplayers, and exclusive benefits for dedicated fans when NFTs are sold."
+        },
+        "block4": {
+          "title": "Alpha Testing",
+          "text": "World of Slaves Game Alpha opens for testing."
+        },
+        "block5": {
+          "title": "Token Issuance",
+          "text": "Token $WOSC (BEP-20) ICO."
+        },
+        "block6": {
+          "title": "Pledge Opening",
+          "text": "Opening of NFT Pledge Yield Function."
+        }
+      }
+    },
+    "section3": {
+      "title": "Official Launch / Sexual Gambling / Player Governance",
+      "content": {
+        "block1": {
+          "title": "Game Launch",
+          "text": "The full game is officially launched, and the arena system is open."
+        },
+        "block2": {
+          "title": "Sexual Gambling",
+          "text": "Use NFTs to enter the arena for the chance of super-high returns."
+        },
+        "block3": {
+          "title": "Player Governance",
+          "text": "DAO governance function, and players decide the future direction of the game."
+        }
+      }
+    },
+    "section4": {
+      "title": "Virtual Reality Integration / Community Plans",
+      "content": {
+        "block1": {
+          "title": "Virtual Reality Interaction",
+          "text": "5DX experience content, combined with VR experience of airplane cup toys, officially launched."
+        },
+        "block2": {
+          "title": "Cross-border Utility",
+          "text": "NFTs from various large-scale projects can be used in games to obtain different resources."
+        },
+        "block3": {
+          "title": "Double Enjoyment",
+          "text": "IRL offline nightclub cooperation activities, and the first wave of NFT purchases offers exclusive access to private parties."
+        },
+        "block4": {
+          "title": "PVP system",
+          "text": "PVP is now available, and the strongest slaves are battling each other."
+        }
+      }
+    }
+  },
+  "HomeFooter": {
+    "block1": {
+      "link_home": "Home",
+      "link_marketplace": "Marketplace"
+    },
+    "block2": {
+      "link_careers": "Careers",
+      "link_collaboration": "Collaboration",
+      "link_whitepaper": "Whitepaper"
+    },
+    "block3": {
+      "subscribe_title": "Join Our Wishlist",
+      "subscribe_mail_label": "Email*",
+      "subscribe_submit": "Submit"
+    },
+    "block4": {
+      "follow_title": "Follow Us On:"
+    },
+    "block5": {
+      "copyright": "© 2023 by worldofslaves.io All Rights reserved."
+    },
+    "block6": {
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy"
+    },
+    "block7": {
+      "back_to_top": " "
+    }
+  },
+  "LoginControl": {
+    "create_account": {
+      "success": "Player Created"
+    },
+    "userinfo": {
+      "userid": {
+        "uncreated": "Player Not Created"
+      }
+    },
+    "buttons": {
+      "install": "Install",
+      "reload": "Reload",
+      "connect": "Connect",
+      "login": "Login",
+      "logout": "Logout"
+    },
+    "menu": {
+      "create_account": "Create Player Profile",
+      "inventory": "Inventory",
+      "mailbox": "Mailbox",
+      "logout": "Logout",
+      "nft": "NFT",
+      "userprofile": "User Profile",
+      "changepassword": "Change Password",
+      "staking": "Staking"
+    }
+  },
+  "EirAppBar": {
+    "create_account": {
+      "success": "Player Created",
+      "button_create": "Player Create"
+    },
+    "buy_button": {
+      "button_trade_og": "Trade WOSC"
+    },
+    "play_button": "Play",
+    "freemint_button": "Go to Freemint",
+    "nft200_button": "Minting Event",
+    "side_bar": {
+      "userinfo": {
+        "userid": {
+          "uncreated": "Player Not Created",
+          "unlogin": "Not Logged In"
+        }
+      },
+      "download": {
+        "title": "Game Download",
+        "open_game": "Game Launch"
+      }
+    }
+  },
+  "Careers": {
+    "title": "Careers",
+    "panel1": {
+      "title": "Operation",
+      "content1": {
+        "title": "Game Operation",
+        "content1": {
+          "section1": {
+            "title": "Job Descriptions",
+            "list": {
+              "item1": "As a Social Media Specialist, you'll be responsible for building, engaging, and managing new and existing social media communities, writing and creating content, posting this content, managing a content calendar, and engaging with our consumers on various social media platforms",
+              "item2": "Building social & digital media strategies is a hands-on execution role that requires expert-level knowledge of social and digital media strategy",
+              "item3": "Take a deep dive into the business needs and key objectives",
+              "item4": "Creating or curating engaging content and campaigns for social media networks including Facebook, Instagram, TikTok, and more",
+              "item5": "Working with social, account strategy, and communication teams to develop strategies",
+              "item6": "Posting updates across social media platforms",
+              "item7": "Engaging with and managing communities on social media through comments, direct messages, stories, etc."
+            }
+          },
+          "section2": {
+            "title": "Job Requirements",
+            "list": {
+              "item1": "Creating or curating engaging content and campaigns for social media networks including Facebook, Instagram, TikTok, Discord and more",
+              "item2": "Strong understanding of gaming, crypto, web3, DeFi and NFTs is a MUST",
+              "item3": "Ability to travel or work outside normal business hours, only as needed"
+            }
+          },
+          "section3": {
+            "title": "Work Environment",
+            "list": {
+              "item1": "This position performs the majority of duties remotely or in-person as needed",
+              "item2": "This position requires marketing to operate in different time zones as needed"
+            }
+          }
+        }
+      }
+    }
+  },
+  "Collaboration": {
+    "title": "Collaboration",
+    "section1": "The \"World of Slaves\" team is an independent online game company that possesses professional and experienced capabilities in developing internet applications, services, and other technologies. Our elite team is committed to the concept of \"doing every game well\" and continually develops various types of games for players.",
+    "section2": "As we expand our business, we aim to establish deeper cooperation with various industries to expand our user base through more channels and resources. We offer our partners continuous, stable, and high return rewards for their contributions, and we hope to leverage our advantages to create a successful and mutually beneficial partnership.",
+    "section3": {
+      "part1": "We welcome the opportunity to work with you to develop a vast game market together. Please don't hesitate to contact us at ",
+      "part2": "."
+    }
+  },
+  "Signup": {
+    "title": "WorldOfSlaves.io",
+    "subheader": "Signup",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "accept": "I accept all of privacy policy and terms of service.",
+    "recaptcha": {
+      "label": "I'm not robot"
+    },
+    "mail": {
+      "label": "Email",
+      "placeholder": "you@your.com"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "your password"
+    },
+    "passwordConfirm": {
+      "label": "Password Confirm",
+      "placeholder": "Input your password again"
+    },
+    "buttons": {
+      "check": "Check",
+      "checked": "Checked",
+      "verify": "Verify",
+      "verified": "Verified",
+      "submit": "Signup",
+      "submitted": "Submitted",
+      "login": "Login",
+      "forgotpassword": "Forgot Password?"
+    },
+    "messages": {
+      "initial": "\u00A0",
+      "completed": "Signup Completed, Please check your mail box to verify your account.",
+      "failed": "Signup Failed, Please try it later.",
+      "error": {
+        "error_20000": "Check Account Available uncompleted, Service ERROR, Please try it later.",
+        "error_20003": "Check Account Available uncompleted, Service ERROR, Please try it later.",
+        "error_20004": "Check Account Available uncompleted, CAN Not use this email address to Signup.",
+        "error_30000": "Signup uncompleted, Service ERROR, Please try it later.",
+        "error_30001": "Signup uncompleted, CAN Not use this email address to Signup.",
+        "error_30002": "Signup uncompleted, CAN Not use this email address to Signup.",
+        "error_30003": "Signup uncompleted, Service ERROR, Please try it later.",
+        "error_30004": "Signup uncompleted, Service ERROR, Please try it later."
+      }
+    }
+  },
+  "Login": {
+    "title": "WorldOfSlaves.io",
+    "subheader": "Login",
+    "recaptcha": {
+      "label": "I'm not robot"
+    },
+    "mail": {
+      "label": "Email",
+      "placeholder": "you@your.com"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "your password"
+    },
+    "code": "Code",
+    "buttons": {
+      "login": "Login",
+      "signup": "Signup",
+      "forgotpassword": "Forgot Password?"
+    },
+    "messages": {
+      "initial": "\u00A0",
+      "completed": "Login Completed",
+      "failed": "Login Failed, Please try it later.",
+      "error": {
+        "error_20000": "Login Failed, Service ERROR, Please try it later.",
+        "error_20003": "Login Failed, Service ERROR, Please try it later.",
+        "error_20004": "Login Failed, Incorrect EMail Address or Password."
+      }
+    }
+  },
+  "ForgotPassword": {
+    "title": "WorldOfSlaves.io",
+    "subheader": "Forgot Password",
+    "recaptcha": {
+      "label": "I'm not robot"
+    },
+    "mail": {
+      "label": "Email",
+      "placeholder": "you@your.com"
+    },
+    "buttons": {
+      "submit": "Submit",
+      "submitted": "Mail Sent",
+      "login": "Login",
+      "signup": "Signup"
+    }
+  },
+  "ResetPassword": {
+    "title": "WorldOfSlaves.io",
+    "subheader": "New Password",
+    "recaptcha": {
+      "label": "I'm not robot"
+    },
+    "password": {
+      "label": "Current Password",
+      "placeholder": "Your Current Password"
+    },
+    "newpassword": {
+      "label": "Create New Password",
+      "placeholder": "Create New Password"
+    },
+    "passwordconfirm": {
+      "label": "Confirm New Password",
+      "placeholder": "Confirm New Password"
+    },
+    "buttons": {
+      "submit": "Change",
+      "submitted": "Changed",
+      "login": "Login",
+      "signup": "Signup"
+    }
+  },
+  "UserVerify": {
+    "title": "WorldOfSlaves.io",
+    "subheader": "Signup Verification",
+    "recaptcha": {
+      "label": "I'm not robot"
+    },
+    "buttons": {
+      "unconfirmed": "Confirm",
+      "confirmed": "Confirmed",
+      "login": "Login"
+    }
+  },
+  "ReCAPTCHA": {
+    "info": {
+      "part1": "This site is protected by reCAPTCHA and the Google ",
+      "part2": " and ",
+      "part3": " apply.",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "default": {
+      "label": "reCAPTCHA Verify"
+    }
+  },
+  "UserProfile": {
+    "title": "User Profile",
+    "uid": {
+      "label": "Account"
+    },
+    "nickname": {
+      "label": "Nickname"
+    },
+    "newNickname": {
+      "label": "Edit Nickname",
+      "placeholder": "Input your new nickname"
+    },
+    "buttons": {
+      "login": "Login",
+      "save": "Save"
+    },
+    "wallet": {
+      "signed": {
+        "text": "Wallet Signed"
+      }
+    },
+    "save": {
+      "success": "Save Completed"
+    }
+  },
+  "Campaign2304": {
+    "page1_title": "Home",
+    "page2_title": "Introduction",
+    "page3_title": "NFT Gallery",
+    "page4_title": "NFT Utility",
+    "page5_title": "Mint Tutorial",
+    "page6_title": "FAQ",
+    "countdown_left": "Time left for Start",
+    "countdown_unit_day": "days ",
+    "countdown_unit_hour": "hrs ",
+    "countdown_unit_minute": "mins ",
+    "countdown_unit_second": "sec",
+    "countdown_adtext": "Explore your wildest erotic fantasies with the world's first Web3 erotic game - World of Slaves! \n800 Limited NFTs now available.\nDive into the Web3 with your fantasies.\n\nSatisfy your desires, mint your imagination.",
+    "page7_text": "Worldwide Debut!\n800 NFTs for 800 Erotic Fantasies\nFree Mint",
+    "page7_mint_whitelist": "Whitelist",
+    "page7_mint_whitelist_line2": "Mint",
+    "page7_mint_public": "Public",
+    "page7_mint_public_line2": "Mint",
+    "page7_mint_start": "Start Minting!",
+    "page7_mint_ing": "Minting...",
+    "page7_wallet_notready": "Connect Wallet",
+    "page7_wallet_metamaskonly": "Metamask Only",
+    "page7_wallet_install": "Install Metamask",
+    "page7_wallet_install_line2": "Please install the MetaMask wallet and open this page with the browser in MetaMask.",
+    "page7_wallet_switch_chain": "Switch to Binance Smart Chain",
+    "page7_remain_text": "Remaining quantity of NFTs",
+    "page7_complete": "Your NFT has been minted successfully.\nJoin our Discord community to get lottery qualification!",
+    "page7_nft_contract_address_title": "NFT Contract Address: ",
+    "gallery_button": "Unlock all erotic positions",
+    "gallery_text": "Stay tuned!",
+    "utiltiy_title_1": "\"World of Slaves\" Official NFT",
+    "utiltiy_body_1": "Chance to win the official version NFT of \"World of Slaves\" for 10 lucky winners.",
+    "utiltiy_title_2": "Giveaway of Sex Toy",
+    "utiltiy_body_2": "Sex Toy lottery qualification for \"Be Gentle 800\" NFT holders.",
+    "utiltiy_title_3": "Share 300,000 WOSC Token",
+    "utiltiy_body_3": "Attending AGA Adult Anime Exhibition in Taipei, Taiwan on May 13-14. Check-in and register at the \"World of Slaves\" booth to share 300,000 $WOSC tokens.",
+    "utiltiy_title_4": "Get Double WOSC Token Airdrop",
+    "utiltiy_body_4": "The holders of \"Be Gentle 800\" will get double reward after purchasing the \"World of Slaves\" official NFT.",
+    "faq_q1": "Q1. Which wallets are supported for this minting event?",
+    "faq_a1": "MetaMask is the only supported wallet. Please do not use any other wallets or cold wallets to avoid minting failure.",
+    "faq_q2": "Q2. What will be the total supply of \"Be Gentle 800\" NFT?",
+    "faq_a2": "A total of 800 NFTs were issued this time. Priority minting will be available to whitelist members on May 19, while public minting will be open on May 20-21.",
+    "faq_q3": "Q3. What blockchain is used to issue this NFT?",
+    "faq_a3": "The “Be Gentle 800” NFT series is based on the BSC chain with ERC-721 protocol.",
+    "faq_q4": "Q4. What is the limit for claiming this time?",
+    "faq_a4": "During the minting process, each wallet is limited to minting one NFT only.",
+    "faq_q5": "Q5. What is the connection between \"Be Gentle 800\" NFT and \"World of Slaves\"?",
+    "faq_a5": "The \"Be Gentle 800\" NFT series, created by \"World of Slaves\", is designed to explore the imagination of sensuality. Although it cannot be used in the game, it possesses various utilities as mentioned above.",
+    "countdown_time": "Whitelist Mint: May 19, 2023, 11:59 to May 19, 2023, 23:59 (GMT+8)\nPublic Mint: May 20, 2023, 11:59  to May 21, 2023, 23:59 (GMT+8)",
+    "page7_mint_error_20000": "Mint Error, Check Begin Time Failed",
+    "page7_mint_error_20001": "Mint Error, Check Expire Time Failed",
+    "page7_mint_error_20002": "Mint Error, Not In Valid Time Period",
+    "page7_mint_error_20003": "Mint Error, Your Wallet Address Not In Whitelist",
+    "page7_mint_error_20004": "Mint Error, Wallet Address Verify Failed",
+    "page7_mint_error_20005": "Mint Error, Transaction Failed. Execution Reverted",
+    "page7_mint_error_20006": "Mint Error, User Denied.",
+    "page7_mint_error_20007": "Mint Error, Metamask Error",
+    "page7_mint_error_20008": "Mint Error, Metamask Error",
+    "page7_mint_error_20009": "Mint Error, Metamask Error",
+    "page7_mint_error_20010": "Mint Error, Transaction Failed. Execution Reverted: Not Begin",
+    "page7_mint_error_20011": "Mint Error, Transaction Failed. Execution Reverted: Time Expired",
+    "page7_mint_error_20012": "Mint Error, Transaction Failed. Execution Reverted: Insufficient",
+    "page7_mint_error_20013": "Mint Error, Transaction Failed. Execution Reverted: Address has already claimed",
+    "page7_mint_error_20014": "Mint Error, Transaction Failed. Execution Reverted: Invalid proof of Whitelist",
+    "page7_mint_error_30000": "Mint Error, Check Begin Time Failed",
+    "page7_mint_error_30001": "Mint Error, Check Expire Time Failed",
+    "page7_mint_error_30002": "Mint Error, Not In Valid Time Period",
+    "page7_mint_error_30005": "Mint Error, Transaction Failed. Execution Reverted",
+    "page7_mint_error_30006": "Mint Error, User Denied.",
+    "page7_mint_error_30007": "Mint Error, Metamask Error",
+    "page7_mint_error_30008": "Mint Error, Metamask Error",
+    "page7_mint_error_30009": "Mint Error, Metamask Error",
+    "page7_mint_error_30010": "Mint Error, Transaction Failed. Execution Reverted: Not Begin",
+    "page7_mint_error_30011": "Mint Error, Transaction Failed. Execution Reverted: Time Expired",
+    "page7_mint_error_30012": "Mint Error, Transaction Failed. Execution Reverted: Insufficient",
+    "page7_mint_delay": "To enhance the security level of the system and comprehensively optimize the visual performance of NFT images, the \"Be Gentleman NFT\" Free Mint event will be postponed until May 19-21 (tentatively). For details, please refer to the community announcement."
+  },
+  "NFT200": {
+    "page1_title": "Overview",
+    "page2_title": "Utility",
+    "page3_title": "FAQ",
+    "countdown_left": "coming soon",
+    "countdown_unit_day": "days ",
+    "countdown_unit_hour": "hrs ",
+    "countdown_unit_minute": "mins ",
+    "countdown_unit_second": "sec",
+    "countdown_adtext": " ",
+    "countdown_time0": "Preorder \n2023/06/30 11:59 ~ 07/01 23:59\n(GMT+8)",
+    "countdown_time1": "Pre-ordered & Whitelisted Mint\nFrom July 20, 2023, 11:59 to\nJuly 21,2023, 23:59 (GMT+8)",
+    "countdown_time2": "Public mint\nFrom July 22, 2023, 11:59 to\nJuly 23, 23:59 (GMT+8)",
+    "button_preorde_rentry": "Pre-ordered members",
+    "button_whitelist_mint": "Whitelisted members",
+    "button_preorder_entry2": "Pre-ordered\nmembers",
+    "button_whitelist_mint2": "Whitelisted\nmembers",
+    "button_public_entry": "Public sale",
+    "button_preorder": "Preorder",
+    "button_preorderfull": "All reservations are full",
+    "button_query": "Check",
+    "button_query_processing": "Processing...",
+    "whitelist_query_hint": "Whitelist Checker",
+    "whitelist_query_exist": "The wallet has exsited in whitelist.",
+    "whitelist_query_notfound": "This wallet does not exist in whitelist!",
+    "page1_text": "The \"Genesis Beauty Slaves NFT Minting Event\" is offered by the first 18+ Web3 game \"World of Slaves\", including staking and trading features.\n6 beautiful slave characters\n12 seductive poses.\nLimited to 200 pieces!",
+    "page2_title1": "Staking Rewards",
+    "page2_body1": "50% chance to obtain SSR NFT cards to earn high staking reward.",
+    "page2_title2": "Token Airdrop Reward",
+    "page2_body2": "Token airdop starting from July 21st to 27th.\nHolders who have both \"Be Gentleman 800 NFT\" and \"The Genesis Beauty Slaves NFT\" will receive double token airdrops.",
+    "page2_title3": "Unlock the Beauty Slaves",
+    "page2_body3": "Just have fun and do the BDSM with you Beauty Slaves in the game.",
+    "page2_title4": "Party Invitation",
+    "page2_body4": "Get the Invitation to cosplay party, community  gathering and secret events.",
+    "gallery_button": "Character introduction",
+    "char_text1": "The cold-faced beauty who is used to being fuck every day -\nGrowing up in a brothel, eroticism is as common to her as eating and drinking. Currently serving as the head of female slaves, she is responsible for the internal affairs and training of the brothel. She will be your best assistant.",
+    "char_text2": "The foreign sword dancer who was captured as a prisoner - with a strong body, flexible joints, and a wild sexual concept of the barbarian tribe, she is both a proud warrior and a lustful beast, making her the perfect choice for those seeking excitement.",
+    "char_text3": "A simple and innocent girl who grew up in the countryside -\nShy and timid, yet excited by the gaze of others, a expectable newcomer full of potential,\nThis awkwardness is overflowing with charm that makes people want to love or bully her.",
+    "char_text4": "Obsessive Love for the Master -\nThe female slave picked up from the ruins, like the Imprinting  of a newly born bird, will love the master no matter how she is treated, As long as she can keep you by her side, she will do anything.",
+    "char_text5": "The Egyptian heiress is a mesugaki -\nShe is the daughter of a noble from the Egyptian province who has become a slave. She is arrogant, capricious, sharp-tongued, and haughty, making people's fists and penises hard. She must be severely taught a lesson.",
+    "char_text6": "Mom……Mommy--\nShe was once the daughter of a pharmacist's family, with a gentle and loving personality. Everyone wanted to melt into her warm embrace, as she selflessly comforted anyone who sought maternal love. She was the dream of all those who yearned for motherly affection.",
+    "page3_faq_q1": "Q1: What wallet should I use to log in and mint?",
+    "page3_faq_a1": "Users must use the Metamask wallet for logging in.\nOther cold or hot wallets cannot be used.",
+    "page3_faq_q2": "Q2: What difference does it make to be on the whitelist? ",
+    "page3_faq_a2": "Whitelisted users have the opportunity to mint their NFTs before the public sale on July 20th. However, please note that there is still a chance that they may sell out before you mint one. We encourage users to make their purchase as early as possible.",
+    "page3_faq_q3": "Q3: Is it possible to sell out before the public sale? ",
+    "page3_faq_a3": "Yes. If the whitelist minting period has already sold out, there will be no public sale.",
+    "page3_faq_q4": "Q4: What is pre-order? How can I participate? ",
+    "page3_faq_a4": "Pre-order is a program to ensure the benefits of community members. It is not open to the public.",
+    "page3_faq_q5": "Q5: Is it normal that there is a 50% chance of obtaining an SSR in this event?",
+    "page3_faq_a5": "After the game is launched, players will have the opportunity to mint their exclusive NFTs within the game. This Genesis Beauty Slaves NFT Minting Event is the first official release of NFTs, and as such, it offers high rewards to holders as a special promotion.",
+    "page3_faq_a5_extra1": "50% 機率可取得SSR",
+    "page3_faq_a5_extra2": "30% 機率可取得SR",
+    "page3_faq_a5_extra3": "20% 機率可取得R",
+    "page3_faq_q6": "Q6: Which blockchain is used to issue these NFTs?",
+    "page3_faq_a6": "The Genesis Beauty Slaves NFTs are issued on the Binance Smart Chain (BSC) using the ERC-721 protocol.",
+    "page3_faq_q7": "Q7: What is the maximum limit for minting in this event? ",
+    "page3_faq_a7": "Whitelist mint: Whitelisted members can purchase a maximum of two NFTs and also participate in the public sale.\n\nPublic Sale: No quantity limit.",
+    "page3_faq_q8": "Q8: How can I receive token airdrops?",
+    "page3_faq_a8": "Starting from July 21st, the World of Slaves will take wallet snapshots daily at 11:00 AM. Airdrops will be distributed to wallets holding NFTs based on the quantity held (e.g., if you hold three NFTs, you will receive three times the airdrop). If you lend your NFTs to a friend, they will receive the airdrop instead. Therefore, please ensure that you properly safeguard your NFTs.\nThe \"Be Gentleman 800 NFT\" is a Free Mint event conducted by the project team. If your wallet holds both \"800 Gentleman NFT\" and \"The Genesis Beauty Slaves NFTs\", you will receive double the airdrop rewards.",
+    "page4_mint_successful": "Congratulations, you have successfully made your purchase. \nPlease remember to use the same wallet for minting on the minting day.",
+    "page4_already_claim": "One wallet can only make one purchase.",
+    "page4_viewonbsc": "View on BSCScan",
+    "page7_text": " ",
+    "page7_mint_whitelist": "Whitelist",
+    "page7_mint_whitelist_line2": "Mint",
+    "page7_mint_public": "Public",
+    "page7_mint_public_line2": "Mint",
+    "page7_mint_start": "Start Minting!",
+    "page7_mint_ing": "Minting...",
+    "page7_wallet_notready": "Connect Wallet",
+    "page7_wallet_metamaskonly": "Metamask Only",
+    "page7_wallet_install": "Install Metamask",
+    "page7_wallet_install_line2": "Please install the MetaMask wallet and open this page with the browser in MetaMask.",
+    "page7_wallet_switch_chain": "Switch to Binance Smart Chain",
+    "page7_remain_text": "Remaining quantity of NFTs",
+    "page7_complete": "Your NFT has been minted successfully.\nJoin our Discord community to get hold's role!",
+    "page7_nft_contract_address_title": "NFT Contract Address: ",
+    "page7_mint_delay": " ",
+    "mint": {
+      "error_20000": "Mint Error, Check Begin Time Failed",
+      "error_20001": "Mint Error, Check Expire Time Failed",
+      "error_20002": "Mint Error, Not In Valid Time Period",
+      "error_20003": "Mint Error, Your Wallet Address Not In Whitelist",
+      "error_20004": "Mint Error, Wallet Address Verify Failed",
+      "error_20005": "Mint Error, Transaction Failed. Execution Reverted",
+      "error_20006": "Mint Error, User Denied.",
+      "error_20007": "Mint Error, Metamask Error",
+      "error_20008": "Mint Error, Metamask Error",
+      "error_20009": "Mint Error, Metamask Error",
+      "error_20010": "Mint Error, Transaction Failed. Execution Reverted: Not Yet Started",
+      "error_20011": "Mint Error, Transaction Failed. Execution Reverted: Time has Expired",
+      "error_20012": "Mint Error, Transaction Failed. Execution Reverted: Quantity is Full",
+      "error_20013": "Mint Error, Transaction Failed. Execution Reverted: Quantity for Your Address is Full",
+      "error_20014": "Mint Error, Transaction Failed. Execution Reverted: Invalid proof of Whitelist",
+      "error_20015": "Mint Error, Transaction Failed. Execution Reverted: The Amount does not Match the Price",
+      "error_20017": "Mint Error, Get Price Failed",
+      "error_30000": "Mint Error, Check Begin Time Failed",
+      "error_30001": "Mint Error, Check Expire Time Failed",
+      "error_30002": "Mint Error, Not In Valid Time Period",
+      "error_30005": "Mint Error, Transaction Failed. Execution Reverted",
+      "error_30006": "Mint Error, User Denied.",
+      "error_30007": "Mint Error, Metamask Error",
+      "error_30008": "Mint Error, Metamask Error",
+      "error_30009": "Mint Error, Metamask Error",
+      "error_30010": "Mint Error, Transaction Failed. Execution Reverted: Not Yet Started",
+      "error_30011": "Mint Error, Transaction Failed. Execution Reverted: Time has Expired",
+      "error_30012": "Mint Error, Transaction Failed. Execution Reverted: Quantity is Full",
+      "error_30015": "Mint Error, Transaction Failed. Execution Reverted: The Amount does not Match the Price",
+      "error_30017": "Mint Error, Get Price Failed",
+      "error_40000": "Mint Error, Check Begin Time Failed",
+      "error_40001": "Mint Error, Check Expire Time Failed",
+      "error_40002": "Mint Error, Not In Valid Time Period",
+      "error_40005": "Mint Error, Transaction Failed. Execution Reverted",
+      "error_40006": "Mint Error, User Denied.",
+      "error_40007": "Mint Error, Metamask Error",
+      "error_40008": "Mint Error, Metamask Error",
+      "error_40009": "Mint Error, Metamask Error",
+      "error_40010": "Mint Error, Transaction Failed. Execution Reverted: Not Yet Started",
+      "error_40011": "Mint Error, Transaction Failed. Execution Reverted: Time has Expired",
+      "error_40012": "Mint Error, Transaction Failed. Execution Reverted: Quantity is Full",
+      "error_40013": "Mint Error, Transaction Failed. Execution Reverted: Quantity for Your Address is Full",
+      "error_40016": "Mint Error, Transaction Failed. Execution Reverted: Not Preorder",
+      "error_40017": "Mint Error, Get Price Failed",
+      "error_50000": "Preorder Error, Check Begin Time Failed",
+      "error_50001": "Preorder Error, Check Expire Time Failed",
+      "error_50002": "Preorder Error, Not In Valid Time Period",
+      "error_50005": "Preorder Error, Transaction Failed. Execution Reverted",
+      "error_50006": "Preorder Error, User Denied.",
+      "error_50007": "Preorder Error, Metamask Error",
+      "error_50008": "Preorder Error, Metamask Error",
+      "error_50009": "Preorder Error, Metamask Error",
+      "error_50010": "Preorder Error, Transaction Failed. Execution Reverted: Not Yet Started",
+      "error_50011": "Preorder Error, Transaction Failed. Execution Reverted: Time has Expired",
+      "error_50012": "Preorder Error, Transaction Failed. Execution Reverted: Quantity is Full",
+      "error_50013": "Preorder Error, Transaction Failed. Execution Reverted: Quantity for Your Address is Full",
+      "error_50015": "Preorder Error, Transaction Failed. Execution Reverted: The Amount does not Match the Price",
+      "error_50017": "Preorder Error, Get Price Failed",
+      "error_60000": "Mint Error, Check Begin Time Failed",
+      "error_60001": "Mint Error, Check Expire Time Failed",
+      "error_60002": "Mint Error, Not In Valid Time Period",
+      "error_60003": "Mint Error, Your Wallet Address Not In Whitelist",
+      "error_60004": "Mint Error, Wallet Address Verify Failed",
+      "error_60005": "Mint Error, Transaction Failed. Execution Reverted",
+      "error_60006": "Mint Error, User Denied.",
+      "error_60007": "Mint Error, Metamask Error",
+      "error_60008": "Mint Error, Metamask Error",
+      "error_60009": "Mint Error, Metamask Error",
+      "error_60010": "Mint Error, Transaction Failed. Execution Reverted: Not Yet Started",
+      "error_60011": "Mint Error, Transaction Failed. Execution Reverted: Time has Expired",
+      "error_60012": "Mint Error, Transaction Failed. Execution Reverted: Quantity is Full",
+      "error_60013": "Mint Error, Transaction Failed. Execution Reverted: Quantity for Your Address is Full",
+      "error_60014": "Mint Error, Transaction Failed. Execution Reverted: Invalid proof of Whitelist",
+      "error_60015": "Mint Error, Transaction Failed. Execution Reverted: The Amount does not Match the Price",
+      "error_60016": "Mint Error, Transaction Failed. Execution Reverted: Not Preorder",
+      "error_60017": "Mint Error, Get Price Failed",
+      "error_60018": "Mint Error, Invalid action"
+    }
+  },
+  "COB": {
+    "page1_title": "Overview",
+    "page2_title": "Submission\nTopics",
+    "page3_title": "Creation\nRules",
+    "page4_title": "Authorization\nRules",
+    "page5_title": "Scoring\ncriteria",
+    "page6_title": "Judging\nPanel",
+    "page7_title": "Reward",
+    "page8_title": "Registration\nRules",
+    "page9_title": "Q&A",
+    "icon_twitter": "View the adult group works",
+    "icon_instagram": "View the normal group works"
+  },
+  "LanguageSwitch": {
+    "title": "Language",
+    "locales": {
+      "en": "English",
+      "ja": "日本語",
+      "th": "ภาษาไทย",
+      "vi": "Tiếng Việt",
+      "zh": "中文"
+    }
+  },
+  "useMarket": {
+    "nft": {
+      "redeem": {
+        "processing": "Redeem Processing...",
+        "success": "Redeem Success",
+        "done": "Redeem Done",
+        "failure": ""
+      },
+      "insert": {
+        "processing": "Insertion Progressing...",
+        "done": "Insertion Done"
+      },
+      "sell": {
+        "processing": "Sell Progressing...",
+        "done": "Sell Done"
+      },
+      "stake": {
+        "processing": "Stake Progressing...",
+        "done": "Stake Done"
+      },
+      "eject": {
+        "processing": "Eject Progressing...",
+        "done": "Eject Done"
+      }
+    }
+  },
+  "PlayerNftList": {
+    "title": "NFTs",
+    "item": {
+      "buttons": {
+        "redeem": "Redeem",
+        "insert": "Insert",
+        "cancel": "Cancel",
+        "sell": "List on NFT Market"
+      }
+    },
+    "error": {
+      "error_not_token_owner": "You are not the owner of this NFT",
+      "error_token_not_exist": "This NFT does not exist",
+      "error_token_inserted": "This NFT already inserted"
+    },
+    "notLoggedIn": {
+      "button": "Login"
+    },
+    "notConnected": {
+      "message": "Wallet Not Connected.",
+      "button": "Connect"
+    },
+    "incorrectChain": {
+      "message": "Switch to Binance Smart Chain.",
+      "button": "Switch"
+    },
+    "notInstalled": {
+      "message": "Metamask not Installed or Not Initialized, Please Install Metamask or reinstall.",
+      "button": "Install"
+    },
+    "empty": {
+      "message": "Haha, You do not have anything here."
+    },
+    "tab1": {
+      "title": "All",
+      "empty": {
+        "message": "Haha, You do not have anything here."
+      }
+    },
+    "tab2": {
+      "title": "Can Redeem",
+      "empty": {
+        "message": "You don't have any NFT to Redeem."
+      }
+    },
+    "tab3": {
+      "title": "Can Insert",
+      "empty": {
+        "message": "You don't have any NFT to Insert."
+      }
+    },
+    "tab4": {
+      "title": "Inserted",
+      "empty": {
+        "message": "You didn't Insert any NFT yet."
+      }
+    },
+    "tab5": {
+      "title": "Can Sell (Dev)",
+      "empty": {
+        "message": "You don't have any NFT to Sell."
+      }
+    },
+    "tab6": {
+      "title": "On Sell (Dev)",
+      "empty": {
+        "message": "You didn't have any NFT on Sale now."
+      }
+    }
+  },
+  "useSkuld": {
+    "logout": {
+      "success": "Logout Done"
+    },
+    "ethereumNotDetected": {
+      "error": "Wallet not detected"
+    },
+    "chainIdMismatch": {
+      "error": "ChainId Mismatch"
+    },
+    "noWalletConnected": {
+      "error": "No wallet connected"
+    },
+    "walletSign": {
+      "success": "Signing Done"
+    }
+  },
+  "useMetamask": {
+    "ethereumNotDetected": {
+      "error": "Wallet not detected"
+    },
+    "chainIdMismatch": {
+      "error": "ChainId Mismatch"
+    },
+    "noWalletConnected": {
+      "error": "No wallet connected"
+    }
+  },
+  "nftShopListForSaleDialog": {
+    "title": "Setting for Listing",
+    "method": {
+      "title": "Sell Method",
+      "label": "Sell Method",
+      "placeholder": "Select sell method",
+      "fixed_price": "FIXED PRICE",
+      "sell_to_highest_price": "SELL TO HIGHEST PRICE",
+      "sell_with_declining_price": "SELL WITH DECLINING PRICE"
+    },
+    "currency": {
+      "title": "Currency",
+      "label": "Currency",
+      "placeholder": "Select currency",
+      "bnb": "BNB",
+      "eth": "ETH",
+      "usdt": "USDT"
+    },
+    "price": {
+      "title": "Price"
+    },
+    "begin": {
+      "title": "Begin",
+      "label": "Begin",
+      "placeholder": "Select begin time",
+      "now": "Now"
+    },
+    "expire": {
+      "title": "Expire",
+      "label": "Expire",
+      "placeholder": "Select expire time",
+      "expire_1d": "1 Day",
+      "expire_7d": "7 Days",
+      "expire_30d": "30 Days"
+    },
+    "action": {
+      "cancel": "Cancel",
+      "submit": {
+        "processing": "Processing...",
+        "button": "List on NFT Market"
+      }
+    }
+  },
+  "ChangePassword": {
+    "title": "WorldOfSlaves.io",
+    "subheader": "New Password",
+    "recaptcha": {
+      "label": "I'm not robot"
+    },
+    "password": {
+      "label": "Current Password",
+      "placeholder": "Your Current Password"
+    },
+    "newpassword": {
+      "label": "Create New Password",
+      "placeholder": "Create New Password"
+    },
+    "passwordconfirm": {
+      "label": "Confirm New Password",
+      "placeholder": "Confirm New Password"
+    },
+    "buttons": {
+      "submit": "Change",
+      "submitted": "Changed",
+      "login": "Login",
+      "signup": "Signup"
+    },
+    "messages": {
+      "failed": "Change Password Failed, Please try it later.",
+      "error": {
+        "error_20000": "Change Password Failed, Service ERROR, Please try it later.",
+        "error_20003": "Change Password Failed, Service ERROR, Please try it later.",
+        "error_20004": "Change Password Failed, Incorrect Password."
+      }
+    }
+  },
+  "useNotify": {
+    "error": {
+      "tokenExpired": "The connection has expired, please log in again"
+    }
+  },
+  "UserStaking": {
+    "title": "Staking",
+    "notInstalled": {
+      "message": "Metamask not Installed or Not Initialized, Please Install Metamask or reinstall.",
+      "button": "Install"
+    },
+    "incorrectChain": {
+      "message": "Switch to Binance Smart Chain.",
+      "button": "Switch",
+      "error": ""
+    },
+    "notConnected": {
+      "message": "Wallet Not Connected.",
+      "button": "Connect",
+      "error": ""
+    },
+    "notSigned": {
+      "message": "Wallet not signed.",
+      "button": "Wallet Sign",
+      "error": ""
+    },
+    "error": {
+      "error_160003": "Staking Error, Wallet not detected"
+    },
+    "buttons": {
+      "eject": "Eject",
+      "ejecting": "Ejecting...",
+      "ejected": "Ejected",
+      "close": "Close",
+      "stake": "Stake",
+      "stakeing": "Staking...",
+      "staked": "Staked",
+      "withdraw": "Withdraw"
+    },
+    "dialog": {
+      "labels": {
+        "loading": "Loading...",
+        "amount": "Amount",
+        "cancel": "",
+        "request": "Click button to request withdraw",
+        "sign": "Or click button to request redeem",
+        "redeem": ""
+      },
+      "success": "Redeem Completed",
+      "buttons": {
+        "request": "Withdraw Request",
+        "requesting": "Requesting...",
+        "cancel": "Withdraw Cancel",
+        "canceling": "Canceling...",
+        "redeem": "Withdraw Redeem",
+        "redeeming": "Redeem Processing...",
+        "sign": "Redeem Request",
+        "signing": "Requesting"
+      },
+      "error": {
+        "error_260000": "Redeem Requesting Error, Reward is too small to withdraw",
+        "error_260001": "Redeem Requesting Error, Expired",
+        "error_260002": "Redeem Requesting Error, No Staking Record Found",
+        "error_260003": "Redeem Requesting Error, Wallet sign expired"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "title": "skuld-api",
+  "description": "skuld-api",
+  "version": "0.0.1",
+  "rarity": ["common", "uncommon", "rare", "epic", "legendary"],
+  "traits": [
+    "strength",
+    "dexterity",
+    "constitution",
+    "intelligence",
+    "wisdom",
+    "charisma"
+  ]
+}

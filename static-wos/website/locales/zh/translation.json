@@ -1,0 +1,1162 @@
+{
+  "useViews": {
+    "home": {
+      "n": "回到首頁"
+    },
+    "logs": {
+      "n": "紀錄"
+    },
+    "muinfo": {
+      "n": "虛擬使用者資訊"
+    },
+    "buyog": {
+      "n": "購買 WOSC"
+    },
+    "buyogusdt": {
+      "n": "購買 WOSC"
+    },
+    "deposit": {
+      "n": "入金"
+    },
+    "withdraw": {
+      "n": "出金"
+    },
+    "nftmarket": {
+      "n": "NFT 市集",
+      "e": "NFT 市集"
+    },
+    "nftredeem": {
+      "n": "兌換",
+      "e": "兌換優惠碼"
+    },
+    "assets": {
+      "n": "資產"
+    },
+    "test": {
+      "n": "測試"
+    },
+    "history": {
+      "n": "歷史"
+    },
+    "myauction": {
+      "n": "我的拍賣"
+    },
+    "mailbox": {
+      "n": "信箱"
+    },
+    "inventory": {
+      "n": "背包內容"
+    },
+    "collaboration": {
+      "n": "合作對象"
+    },
+    "careers": {
+      "n": "工作機會"
+    },
+    "shop": {
+      "n": "遊戲商店"
+    },
+    "market": {
+      "n": "市集"
+    },
+    "search": {
+      "n": "搜尋結果"
+    },
+    "userinfo": {
+      "n": "使用者資訊"
+    },
+    "nft": {
+      "n": "NFTs"
+    },
+    "mnft": {
+      "n": "NFT 資產"
+    },
+    "campaign": {
+      "n": "活動"
+    },
+    "signup": {
+      "n": "註冊"
+    },
+    "userverify": {
+      "n": "使用者驗證"
+    },
+    "login": {
+      "n": "登入"
+    },
+    "forgotpassword": {
+      "n": "忘記密碼"
+    },
+    "resetpassword": {
+      "n": "新密碼"
+    },
+    "changepassword": {
+      "n": "修改密碼"
+    },
+    "tutorial": {
+      "n": "教學"
+    },
+    "download": {
+      "n": "下載"
+    },
+    "whitepaper": {
+      "n": "白皮書"
+    },
+    "userprofile": {
+      "n": "用戶資訊"
+    },
+    "userstaking": {
+      "n": "User Staking"
+    },
+    "campaign2304": {
+      "n": "Freemint"
+    },
+    "campaign_nft200": {
+      "n": "NFT200"
+    },
+    "campaignlist": {
+      "n": "歷史活動"
+    }
+  },
+  "HomeMain": {
+    "logo_set": "次世代區塊鍊 GameFi 遊戲",
+    "buy_slaves_assets_text": {
+      "part1": "購買奴隸遊玩，賺取專屬於你的數位資產",
+      "part2": "The Game has a High Degree of Freedom, Dominate the New World",
+      "part3": "Extremely Exciting AAA Game Quality Experience"
+    },
+    "join_us": "加入我們"
+  },
+  "HomeInfo": {
+    "subscribe_title": "追蹤我們",
+    "subscribe_mail_label": "Email*",
+    "subscribe_submit": "輸入",
+    "freemint_button": "前往 Freemint",
+    "nft200_button": "創世女奴 NFT 鑄造活動"
+  },
+  "HomeBuy": {
+    "title": "按照你想要的方式進行",
+    "description": "這是一切的開始，用於購買屬於自己的奴隸資產，利用下列三大系統讓奴隸為你賺錢，並開始自由地遊玩遊戲。",
+    "actions": {
+      "service": "服務顧客",
+      "buy_slaves": "購買奴隸",
+      "training": "訓練奴隸"
+    }
+  },
+  "HomeBe": {
+    "title": "成為其中一員",
+    "block1": {
+      "title": "統御你的僕從，發揮更大的價值",
+      "description": "結合完整的 GameFi 平台功能，讓精明的你將這些利潤投資在特殊的數位資產中。"
+    },
+    "block2": {
+      "title": "適時教育奴隸，滿足您的需求",
+      "description": "讓您獲得令人無法自拔的調教體驗，釋放出強烈的支配慾望。"
+    },
+    "block3": {
+      "title": "針對您量身打造的非凡體驗",
+      "description": "不僅是情色遊戲，根據不同方案最高可提供 4DX 的沉浸式體驗服務。"
+    }
+  },
+  "HomeHouse": {
+    "title": "我們對於這些產出數據感到自豪",
+    "block1": {
+      "title": "市民總數量",
+      "value": "15K"
+    },
+    "block2": {
+      "title": "奴隸總數量",
+      "value": "235K"
+    },
+    "block3": {
+      "title": "死亡的奴隸量",
+      "value": "513K"
+    },
+    "block4": {
+      "title": "調教的奴隸量",
+      "value": "25M"
+    },
+    "block5": {
+      "title": "收穫的 WOSC 量",
+      "value": "597M"
+    },
+    "description": "作為古羅馬的奴隸商人，您擁有一座華麗無比的豪華莊園，運用你的奴隸滿足客戶的原始慾望，獲利後進一步擴大自己的商業帝國。透過精巧的策略規劃，您可以發展出更多的生意機會，同時在這之中享受到非凡的情慾體驗。"
+  },
+  "HomeGetstart": {
+    "description": "精湛的遊戲內藝術彷彿置身於古羅馬，讓奴隸為您賺錢，在房間裡為客人提供娛樂。",
+    "marketplace_button": "市集"
+  },
+  "HomeNFT": {
+    "title": "運用魅力，征服奴隸",
+    "description": "遊戲最大的樂趣在於你正是這些奴隸的主人，擁有她們的所有權利。未來玩家們可以通過購買豐富的道具、房間來擴展遊戲內容，進行冒險和管理。",
+    "image_cover_message": "主人～帶我走 ❤️",
+    "marketplace_button": "市集"
+  },
+  "HomeVRExperience": {
+    "title": "沉浸式的支配體驗",
+    "description": {
+      "part1": "你想對這個性感的奴隸做些什麼？",
+      "part2": "你可以對她做任何想做的事！"
+    },
+    "button1": "A1",
+    "button2": "A2",
+    "button3": "A3",
+    "button4": "A4"
+  },
+  "HomeRoadmap": {
+    "title": "路線圖",
+    "block1": {
+      "title": "2023 Q3",
+      "description": {
+        "part1": "Publish World of Slaves on Polygon Slave",
+        "part2": "World 1st Airdrop : Gladiators will be rewarded to NFT holders",
+        "part3": "ERC-20 governance tokens :  $WOSC ICO preparation",
+        "part4": "GameFi project preparation"
+      }
+    },
+    "block2": {
+      "title": "2023 Q4",
+      "description": {
+        "part1": "$WOSC official ICO and $WOSC staking pool",
+        "part2": "Provide liquidity pool on Uniswap for $WOSC-$USDT",
+        "part3": "Sneak Peak on our GameFi infrastructure and environment Open World of Slaves NFT marketplace",
+        "part4": "Open World of Slaves NFT staking"
+      }
+    },
+    "block3": {
+      "title": "2024 Q1",
+      "description": {
+        "part1": "Publish World of Slaves special room NFT",
+        "part2": "Publish World of Slaves GameFi Alpha Testing",
+        "part3": "$WOSC gets DAO governance function",
+        "part4": ""
+      }
+    },
+    "block4": {
+      "title": "2024 Q2",
+      "description": {
+        "part1": "Beta version open for users",
+        "part2": "Official website go live",
+        "part3": "",
+        "part4": ""
+      }
+    },
+    "section1": {
+      "title": "試玩 X 社群 X Free Mint X 展會 X NFT 公售",
+      "content": {
+        "block1": {
+          "title": "奴隸調教",
+          "text": "首波互動視覺小說的奴隸調教內容試玩體驗，包含其中最具魅力的 6 名角色"
+        },
+        "block2": {
+          "title": "紳士社群",
+          "text": "最狂成人老司機社群上線，每月舉辦空投、情趣用品等超狂好禮"
+        },
+        "block3": {
+          "title": "Free Mint",
+          "text": "800 紳士情慾系列 NFT Free mint 社群活動，參與獲得獨特頭像 NFT"
+        },
+        "block4": {
+          "title": "線下展會",
+          "text": "5/13-14 AGA for Taiwan ，全台最大成人動漫展線下活動參展"
+        },
+        "block5": {
+          "title": "奴隸宇宙",
+          "text": "成人奴隸調教世界 VR 體驗版本釋出，第一人稱極致饗宴"
+        },
+        "block6": {
+          "title": "公開販售",
+          "text": "首波奴隸 NFT 進行開賣， VIP 稀有款限量 200 枚"
+        }
+      }
+    },
+    "section2": {
+      "title": "真人進駐 X 代幣發行 X 質押返利 ",
+      "content": {
+        "block1": {
+          "title": "線上市集",
+          "text": "NFT Marketplace 上線"
+        },
+        "block2": {
+          "title": "跨國合作",
+          "text": "全球最色 荒淫無 DAO 組織合作計畫"
+        },
+        "block3": {
+          "title": "真人進駐",
+          "text": "大尺度 Cosplayer 進駐發行VIP NFT ，粉絲可享專屬相關福利"
+        },
+        "block4": {
+          "title": "搶先試玩",
+          "text": "《奴隸世界》遊戲 Alpha 開放測試"
+        },
+        "block5": {
+          "title": "代幣發行",
+          "text": "代幣 $WOSC (BEP-20) ICO"
+        },
+        "block6": {
+          "title": "質押開啟",
+          "text": "開放 NFT 質押收益功能"
+        }
+      }
+    },
+    "section3": {
+      "title": "正式上線 X 情趣博弈 X 玩家共治",
+      "content": {
+        "block1": {
+          "title": "遊戲上市",
+          "text": "完整遊戲上線，角鬥場系統開放"
+        },
+        "block2": {
+          "title": "情趣博弈",
+          "text": "情趣博弈功能開放，玩家有機會獲得超高回報"
+        },
+        "block3": {
+          "title": "玩家共治",
+          "text": "啟動 DAO 治理功能，開放社群投票"
+        }
+      }
+    },
+    "section4": {
+      "title": "虛實連動 X VR 體驗 X 社群計畫",
+      "content": {
+        "block1": {
+          "title": "虛實互動",
+          "text": "5DX 體驗內容，可結合 VR 體驗的飛機杯玩具正式上線"
+        },
+        "block2": {
+          "title": "跨界賦能",
+          "text": "各大藍籌項目 NFT ，可於遊戲中獲得不同資源"
+        },
+        "block3": {
+          "title": "雙重享受",
+          "text": "未來將結合線下，與實體夜店合作，首波購買 NFT 的尊榮用戶私人派對"
+        },
+        "block4": {
+          "title": "玩家對戰",
+          "text": "PVP 開放，最強奴隸互相比拚較量"
+        }
+      }
+    }
+  },
+  "HomeFooter": {
+    "block1": {
+      "link_home": "回到首頁",
+      "link_marketplace": "市集"
+    },
+    "block2": {
+      "link_careers": "人手招募",
+      "link_collaboration": "商業合作",
+      "link_whitepaper": "白皮書"
+    },
+    "block3": {
+      "subscribe_title": "加進你的願望清單",
+      "subscribe_mail_label": "Email*",
+      "subscribe_submit": "輸入"
+    },
+    "block4": {
+      "follow_title": "來這裡找我們:"
+    },
+    "block5": {
+      "copyright": "© 2023 by worldofslaves.io All Rights reserved."
+    },
+    "block6": {
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy"
+    },
+    "block7": {
+      "back_to_top": " "
+    }
+  },
+  "LoginControl": {
+    "create_account": {
+      "success": "建立遊戲帳號"
+    },
+    "userinfo": {
+      "userid": {
+        "uncreated": "未建立帳號"
+      }
+    },
+    "buttons": {
+      "install": "安裝",
+      "reload": "讀取",
+      "connect": "連線",
+      "login": "登入",
+      "logout": "登出"
+    },
+    "menu": {
+      "create_account": "創建玩家檔案",
+      "inventory": "背包內容",
+      "mailbox": "信箱",
+      "logout": "登出",
+      "nft": "NFT",
+      "userprofile": "個人資料",
+      "changepassword": "修改密碼",
+      "staking": "質押"
+    }
+  },
+  "EirAppBar": {
+    "create_account": {
+      "success": "建立遊戲帳號",
+      "button_create": "建立帳號"
+    },
+    "buy_button": {
+      "button_trade_og": "交易 WOSC"
+    },
+    "play_button": "Play",
+    "freemint_button": "前往 Freemint",
+    "nft200_button": "創世女奴 NFT 鑄造活動",
+    "side_bar": {
+      "userinfo": {
+        "userid": {
+          "uncreated": "未建立帳號",
+          "unlogin": "未登入"
+        }
+      },
+      "download": {
+        "title": "下載安裝程式",
+        "open_game": "進入遊戲"
+      }
+    }
+  },
+  "Careers": {
+    "title": "人才招募",
+    "panel1": {
+      "title": "Operation",
+      "content1": {
+        "title": "Game Operation",
+        "content1": {
+          "section1": {
+            "title": "Job Descriptions",
+            "list": {
+              "item1": "As a Social Media Specialist, you'll be responsible for building, engaging, and managing new and existing social media communities, writing and creating content, posting this content, managing a content calendar, and engaging with our consumers on various social media platforms",
+              "item2": "Building social & digital media strategies is a hands-on execution role that requires expert-level knowledge of social and digital media strategy",
+              "item3": "Take a deep dive into the business needs and key objectives",
+              "item4": "Creating or curating engaging content and campaigns for social media networks including Facebook, Instagram, TikTok, and more",
+              "item5": "Working with social, account strategy, and communication teams to develop strategies",
+              "item6": "Posting updates across social media platforms",
+              "item7": "Engaging with and managing communities on social media through comments, direct messages, stories, etc."
+            }
+          },
+          "section2": {
+            "title": "Job Requirements",
+            "list": {
+              "item1": "Creating or curating engaging content and campaigns for social media networks including Facebook, Instagram, TikTok, Discord and more",
+              "item2": "Strong understanding of gaming, crypto, web3, DeFi and NFTs is a MUST",
+              "item3": "Ability to travel or work outside normal business hours, only as needed"
+            }
+          },
+          "section3": {
+            "title": "Work Environment",
+            "list": {
+              "item1": "This position performs the majority of duties remotely or in-person as needed",
+              "item2": "This position requires marketing to operate in different time zones as needed"
+            }
+          }
+        }
+      }
+    }
+  },
+  "Collaboration": {
+    "title": "商業合作",
+    "section1": "The \"World of Slaves\" team is an independent online game company that possesses professional and experienced capabilities in developing internet applications, services, and other technologies. Our elite team is committed to the concept of \"doing every game well\" and continually develops various types of games for players.",
+    "section2": "As we expand our business, we aim to establish deeper cooperation with various industries to expand our user base through more channels and resources. We offer our partners continuous, stable, and high return rewards for their contributions, and we hope to leverage our advantages to create a successful and mutually beneficial partnership.",
+    "section3": {
+      "part1": "We welcome the opportunity to work with you to develop a vast game market together. Please don't hesitate to contact us at ",
+      "part2": "."
+    }
+  },
+  "Signup": {
+    "title": "WorldOfSlaves.io",
+    "subheader": "註冊帳號",
+    "privacy": "隱私權",
+    "terms": "條款",
+    "accept": "我同意隱私權政策和使用者條款的全部內容。",
+    "recaptcha": {
+      "label": "我不是機器人"
+    },
+    "mail": {
+      "label": "Email",
+      "placeholder": "you@your.com"
+    },
+    "password": {
+      "label": "密碼",
+      "placeholder": "你的密碼"
+    },
+    "passwordConfirm": {
+      "label": "密碼確認",
+      "placeholder": "再次輸入密碼"
+    },
+    "buttons": {
+      "check": "Check",
+      "checked": "Checked",
+      "verify": "檢查",
+      "verified": "已檢查",
+      "submit": "註冊",
+      "submitted": "已送出",
+      "login": "登入",
+      "forgotpassword": "忘記密碼？"
+    },
+    "messages": {
+      "initial": "\u00A0",
+      "completed": "註冊帳號完成，請檢查 EMail 信件以完成帳號驗證",
+      "failed": "註冊帳號未成功，請稍後再試",
+      "error": {
+        "error_20000": "驗證帳號未成功，伺服器回應異常，請稍後再試",
+        "error_20003": "驗證帳號未成功，伺服器回應異常，請稍後再試",
+        "error_20004": "驗證帳號未成功，無法使用這個 EMail 位址",
+        "error_30000": "註冊帳號未成功，伺服器回應異常，請稍後再試",
+        "error_30001": "註冊帳號未成功，無法使用這個 EMail 位址",
+        "error_30002": "註冊帳號未成功，無法使用這個 EMail 位址",
+        "error_30003": "註冊帳號未成功，伺服器回應異常，請稍後再試",
+        "error_30004": "註冊帳號未成功，伺服器回應異常，請稍後再試"
+      }
+    }
+  },
+  "Login": {
+    "title": "WorldOfSlaves.io",
+    "subheader": "登入",
+    "recaptcha": {
+      "label": "我不是機器人"
+    },
+    "mail": {
+      "label": "Email",
+      "placeholder": "you@your.com"
+    },
+    "password": {
+      "label": "密碼",
+      "placeholder": "你的密碼"
+    },
+    "code": "Code",
+    "buttons": {
+      "login": "登入",
+      "signup": "註冊",
+      "forgotpassword": "忘記密碼？"
+    },
+    "messages": {
+      "initial": "\u00A0",
+      "completed": "登入完成",
+      "failed": "登入未成功，請稍後再試",
+      "error": {
+        "error_20000": "登入未成功，伺服器回應異常，請稍後再試",
+        "error_20003": "登入未成功，伺服器回應異常，請稍後再試",
+        "error_20004": "登入失敗，帳號或密碼不正確"
+      }
+    }
+  },
+  "ForgotPassword": {
+    "title": "WorldOfSlaves.io",
+    "subheader": "忘記密碼",
+    "recaptcha": {
+      "label": "我不是機器人"
+    },
+    "mail": {
+      "label": "Email",
+      "placeholder": "you@your.com"
+    },
+    "buttons": {
+      "submit": "送出",
+      "submitted": "信件已寄出",
+      "login": "登入",
+      "signup": "註冊"
+    }
+  },
+  "ResetPassword": {
+    "title": "WorldOfSlaves.io",
+    "subheader": "重設密碼",
+    "recaptcha": {
+      "label": "我不是機器人"
+    },
+    "password": {
+      "label": "目前密碼",
+      "placeholder": "請輸入目前密碼"
+    },
+    "newpassword": {
+      "label": "新密碼",
+      "placeholder": "請輸入新密碼"
+    },
+    "passwordconfirm": {
+      "label": "新密碼確認",
+      "placeholder": "再次輸入新密碼"
+    },
+    "buttons": {
+      "submit": "修改",
+      "submitted": "已修改",
+      "login": "登入",
+      "signup": "註冊"
+    }
+  },
+  "UserVerify": {
+    "title": "WorldOfSlaves.io",
+    "subheader": "Signup Verification",
+    "recaptcha": {
+      "label": "I'm not robot"
+    },
+    "buttons": {
+      "unconfirmed": "Confirm",
+      "confirmed": "Confirmed",
+      "login": "Login"
+    }
+  },
+  "ReCAPTCHA": {
+    "info": {
+      "part1": "本網站採用 reCAPTCHA 保護機制。 並適用 Google ",
+      "part2": " 和 ",
+      "part3": " 。",
+      "privacy": "隱私權政策",
+      "terms": "服務條款"
+    },
+    "default": {
+      "label": "reCAPTCHA 檢查"
+    }
+  },
+  "UserProfile": {
+    "title": "個人資料",
+    "uid": {
+      "label": "帳號"
+    },
+    "nickname": {
+      "label": "暱稱"
+    },
+    "newNickname": {
+      "label": "修改暱稱",
+      "placeholder": "請輸入新暱稱"
+    },
+    "buttons": {
+      "login": "登入",
+      "save": "儲存"
+    },
+    "wallet": {
+      "signed": {
+        "text": "錢包已簽署"
+      }
+    },
+    "save": {
+      "success": "儲存成功"
+    }
+  },
+  "Campaign2304": {
+    "page1_title": "Home",
+    "page2_title": "活動內容",
+    "page3_title": "NFT 內容",
+    "page4_title": "賦能權益",
+    "page5_title": "鑄造教學",
+    "page6_title": "常見問題",
+    "countdown_left": "開放時間還剩",
+    "countdown_unit_day": "天 ",
+    "countdown_unit_hour": "時 ",
+    "countdown_unit_minute": "分 ",
+    "countdown_unit_second": "秒",
+    "countdown_adtext": "＜奴隸世界＞\n全球首款紳士向 Web3 遊戲\n特別發行 800 款情慾系 NFT 頭像\n一起開拓 Web3 極樂宇宙",
+    "page7_text": "全球首發，限量情慾題材 NFT\n免費鑄造",
+    "page7_mint_whitelist": "白名單",
+    "page7_mint_whitelist_line2": "鑄造入口",
+    "page7_mint_public": "一般公開",
+    "page7_mint_public_line2": "鑄造入口",
+    "page7_mint_start": "開始鑄造!",
+    "page7_mint_ing": "鑄造中...",
+    "page7_wallet_notready": "連結錢包",
+    "page7_wallet_metamaskonly": "",
+    "page7_wallet_install": "安裝 Metamask 錢包",
+    "page7_wallet_install_line2": "請安裝 MetaMask 錢包，並以 MetaMask 內的瀏覽器開啟網頁。",
+    "page7_wallet_switch_chain": "切換到 BSC 鏈",
+    "page7_remain_text": "NFT 剩餘量",
+    "page7_complete": "你的 NFT 鑄造完畢了\n快來我們的 Discord 社群參加抽獎吧!",
+    "page7_nft_contract_address_title": "NFT 合約位址: ",
+    "gallery_button": "解鎖全姿勢",
+    "gallery_text": "解開來自靈魂深處的渴望",
+    "utiltiy_title_1": "《奴隸世界》遊戲 VIP NFT 抽獎",
+    "utiltiy_body_1": "《奴隸世界》正式版遊戲 NFT 抽獎實格，共計 10 名。",
+    "utiltiy_title_2": "勁爆情趣禮盒抽獎",
+    "utiltiy_body_2": "800 紳士 NFT 持有者，可於 Discord 社群參加特色情趣抽獎活動。",
+    "utiltiy_title_3": "300000 代幣獎池瓜分活動",
+    "utiltiy_body_3": "5/13 - 14 出席 AGA 成人動漫展，至「奴隸世界」攤位打卡登記，即可瓜分即將發行的 $WOSC Token 300000枚・",
+    "utiltiy_title_4": "購入遊戲 NFT ，空投雙倍領",
+    "utiltiy_body_4": "參與《奴隸世界》遊戲 NFT 公售，成功購買者\n即可享雙倍 WOSC 幣空投獎勵。",
+    "faq_q1": "Q1 請問要用什麼錢包登入？",
+    "faq_a1": "請用戶一律使用 Metamask 錢包登入",
+    "faq_q2": "Q2 請問發行數量有多少？",
+    "faq_a2": "本次共發行 800 張 NFT，5月19日開放白名單會員優先鑄造，5月20-21日開放公開鑄造。",
+    "faq_q3": "Q3 此次 NFT 由哪條區塊鏈發行？",
+    "faq_a3": "會上 BSC 鏈，並基於 ERC-721 協議發行。",
+    "faq_q4": "Q4 此次鑄造上限為？",
+    "faq_a4": "每個錢包限鑄造 1 個",
+    "faq_q5": "Q5 ＜ 800 紳士＞ NFT 與《奴隸世界》關聯是？",
+    "faq_a5": "800 紳士 NFT ，是由《奴隸世界》所發行的紀念版 NFT ，作為彰顯多元情慾形式的頭像。紀念用 NFT 無法進行遊戲，但享有多種賦能，並可參加社群抽獎活動。",
+    "countdown_time": "白單鑄造：2023 年 5 月 19 日 11:59 至 5 月 19 日 23:59 （新港台時間 GMT+8）\n公開鑄造：2023 年 5 月 20 日 11:59 至 5 月 21 日 23:59 （新港台時間 GMT+8）",
+    "error_20000": "鑄造失敗，檢查開始時間發生錯誤",
+    "error_20001": "鑄造失敗，檢查結束時間發生錯誤",
+    "error_20002": "鑄造失敗，活動尚未開始或已結束",
+    "error_20003": "鑄造失敗，你的錢包位址不在白名單中",
+    "error_20004": "鑄造失敗，錢包位址驗證發生錯誤",
+    "error_20005": "鑄造失敗，錢包交易發生錯誤。交易失敗",
+    "error_20006": "鑄造失敗，使用者中止操作",
+    "error_20007": "鑄造失敗， Metamask 錯誤",
+    "error_20008": "鑄造失敗， Metamask 錯誤",
+    "error_20009": "鑄造失敗， Metamask 錯誤",
+    "error_20010": "鑄造失敗，錢包交易發生錯誤：尚未開始",
+    "error_20011": "鑄造失敗，錢包交易發生錯誤：已結束",
+    "error_20012": "鑄造失敗，錢包交易發生錯誤：數量已滿",
+    "error_20013": "鑄造失敗，錢包交易發生錯誤：此錢包位址已鑄造",
+    "error_20014": "鑄造失敗，錢包交易發生錯誤：白名單驗證失敗",
+    "error_30000": "鑄造失敗，檢查開始時間發生錯誤",
+    "error_30001": "鑄造失敗，檢查結束時間發生錯誤",
+    "error_30002": "鑄造失敗，活動尚未開始或已結束",
+    "error_30005": "鑄造失敗，錢包交易發生錯誤",
+    "error_30006": "鑄造失敗，使用者中止操作",
+    "error_30007": "鑄造失敗， Metamask 錯誤",
+    "error_30008": "鑄造失敗， Metamask 錯誤",
+    "error_30009": "鑄造失敗， Metamask 錯誤",
+    "error_30010": "鑄造失敗，錢包交易發生錯誤：尚未開始",
+    "error_30011": "鑄造失敗，錢包交易發生錯誤：已結束",
+    "error_30012": "鑄造失敗，錢包交易發生錯誤：數量已滿",
+    "page7_mint_delay": "為提升系統安全層級，並全面優化 NFT 圖像的視覺表現，「800 紳士 NFT Free Mint」活動將延後至5月19-21日進行（暫定），詳細情形請參考社群說明。 "
+  },
+  "NFT200": {
+    "page1_title": "發行計畫",
+    "page2_title": "賦能權益",
+    "page3_title": "FAQ",
+    "countdown_left": "coming soon",
+    "countdown_unit_day": "天 ",
+    "countdown_unit_hour": "時 ",
+    "countdown_unit_minute": "分 ",
+    "countdown_unit_second": "秒",
+    "countdown_adtext": " ",
+    "countdown_time0": "預購時間\n2023/06/30 11:59 ~ 07/01 23:59\n(GMT+8)",
+    "countdown_time1": "預購者與白單鑄造\n2023 年 7 月 20 日 11:59 至\n2023 年 7 月 21 日 23:59 止\n(GMT+8)",
+    "countdown_time2": "公開販售\n2023 年 7 月 22 日 11:59 至\n2023 年 7 月 23 日 23:59 止\n(GMT+8)",
+    "button_preorde_rentry": "預購者入口",
+    "button_whitelist_mint": "白單鑄造",
+    "button_preorder_entry2": "預購者入口",
+    "button_whitelist_mint2": "白單鑄造",
+    "button_public_entry": "公售入口",
+    "button_preorder": "預購",
+    "button_preorderfull": "已額滿",
+    "button_query": "查詢",
+    "button_query_processing": "處理中...",
+    "whitelist_query_hint": "白單查詢",
+    "whitelist_query_exist": "此錢包，已存在白名單",
+    "whitelist_query_notfound": "此錢包不存在於白名單",
+    "page1_text": "「創世女奴 NFT 鑄造活動」為，《奴隸世界》遊戲 NFT\n具備質押賺幣與交易功能\n6 款美女奴隸角色，12 種性感姿勢\n限量 200 張 !",
+    "page2_title1": "質押收益",
+    "page2_body1": "50% 獲得 SSR，獲取高額質押收益",
+    "page2_title2": "代幣空投",
+    "page2_body2": "自 7 月 21 日起，連續 7 天，對持有者空投代幣。\n同時持有「800 紳士 NFT 鑄造活動」及「創世女奴 NFT 鑄造活動」NFT 者，\n每日可享兩倍空投",
+    "page2_title3": "解鎖女神",
+    "page2_body3": "遊玩《奴隸世界》遊戲，並在遊戲中與性感角色連結互動，體驗全球首款\n「可以調教的 NFT」",
+    "page2_title4": "線下派對",
+    "page2_body4": "加入老司機社群，參與大尺度 Cosplay、女模私拍等閉門活動。",
+    "gallery_button": "角色介紹",
+    "char_text1": "將澀澀當日常的冷臉美人——\n從小在妓院長大，情色對她而言宛如吃飯喝水，\n目前擔任女奴總管，負責妓院內務與調教事宜，她將會是您最好的幫手。",
+    "char_text2": "被俘虜的異國劍舞者——\n結實的身體、柔軟的關節，富含蠻族野性的性觀念，\n既是高傲的戰士也是淫亂的母獸，是您尋求刺激的不二選擇。",
+    "char_text3": "鄉下長大的純樸女孩——\n害羞且靦腆可愛，卻會因他人目光而興奮，充滿潛質的重量級新人，\n這份生澀中滿溢引人疼愛、或讓人想欺負的魅力。",
+    "char_text4": "對主人的病態之戀——\n從廢墟中撿到的女奴，宛如初生雛鳥的烙印，無論被怎麼對待都會愛著主人，\n只要能將您留在身邊，無論什麼事她都會去實行。",
+    "char_text5": "埃及千金是個雌大鬼——\n淪為奴隸的埃及行省貴族之女，囂張任性、毒舌且趾高氣昂，\n讓人拳頭和下面一起硬起來，一定要狠狠教訓她。",
+    "char_text6": "媽、媽媽——\n曾是藥師家的女兒，性格溫柔慈愛，每個人都想融化在她溫暖的胸懷之中，\n不分對象地無私撫慰，乃所有追求母性之人的夢想。",
+    "page3_faq_q1": "Q1 請問要用什麼錢包登入?",
+    "page3_faq_a1": "請用戶一律使用 Metamask 錢包登入，其他冷熱錢包皆無法使用。",
+    "page3_faq_q2": "Q2 請問持有白名單能有什麼差別？",
+    "page3_faq_a2": "白名單用戶可以在7 月 20 日（公售之前）提早鑄造，但仍有可能售罄搶不到，\n請用戶趁早排隊購買。",
+    "page3_faq_q3": "Q3 公售有可能買不到嗎？",
+    "page3_faq_a3": "有。如果白單鑄造期間已經賣完，則不會有公售。",
+    "page3_faq_q4": "Q4 什麼是預購？如何參與？",
+    "page3_faq_a4": "預購是為了保障社群成員福利所規劃的方案，只要預先付款，便可保證購買到至少一個，僅限具備特定 Discord 身份組的玩家參與，不對外開放。",
+    "page3_faq_q5": "Q5 此活動有50%的機率能獲取 SSR？這是正常的嗎？",
+    "page3_faq_a5": "由於遊戲上線後，會開放玩家在遊戲內自行鑄造專屬的 NFT。\n本次創世女奴 NFT 鑄造活動，是首次正式版 NFT 發行，因此提供高額的回饋給玩家。",
+    "page3_faq_a5_extra1": "50% 機率可取得 SSR",
+    "page3_faq_a5_extra2": "30% 機率可取得 SR",
+    "page3_faq_a5_extra3": "20% 機率可取得 R",
+    "page3_faq_q6": "Q6 此次 NFT 由哪條區塊鏈發行?",
+    "page3_faq_a6": "由 BSC 鏈 ERC-721 協議發行。",
+    "page3_faq_q7": "Q7 此次鑄造上限為何？",
+    "page3_faq_a7": "白單：一次一個，可重覆排隊一次，最多只能買兩個也可參與公售。\n公售：一次一個，可重覆排隊，不限排隊次數、不限購買數量。",
+    "page3_faq_q8": "Q8 如何獲得代幣空投？",
+    "page3_faq_a8": "項目方會從 7 月 21 日起，每日 11 點進行錢包快照，針對持有NFT的錢包，依持有數量進行空投（持有三個 NFT 就投三倍）。若你的 NFT 借給朋友，則你的朋友會收到空投。因此請妥善保管您的 NFT。\n《800 紳士 NFT》為項目方所進行的 Free Mint 活動，若錢包中同時具有《800 紳士 NFT》跟《創世女奴 NFT 鑄造活動》，可獲得兩倍的空投獎勵。",
+    "page4_mint_successful": "預購成功，請記得在指定日期回來領取。",
+    "page4_already_claim": "每個錢包位置僅能預購一次",
+    "page4_viewonbsc": "在 BSCScan 上檢視",
+    "page7_text": " ",
+    "page7_mint_whitelist": "白名單",
+    "page7_mint_whitelist_line2": "鑄造入口",
+    "page7_mint_public": "一般公開",
+    "page7_mint_public_line2": "鑄造入口",
+    "page7_mint_start": "開始鑄造!",
+    "page7_mint_ing": "鑄造中...",
+    "page7_wallet_notready": "連結錢包",
+    "page7_wallet_metamaskonly": "",
+    "page7_wallet_install": "安裝 Metamask 錢包",
+    "page7_wallet_install_line2": "請安裝 MetaMask 錢包，並以 MetaMask 內的瀏覽器開啟網頁。",
+    "page7_wallet_switch_chain": "切換到 BSC 鏈",
+    "page7_remain_text": "NFT 剩餘量",
+    "page7_complete": "你的 NFT 鑄造完畢了\n快來我們的 Discord 社群領取身份組！",
+    "page7_nft_contract_address_title": "NFT 合約位址： ",
+    "page7_mint_delay": " ",
+    "mint": {
+      "error_20000": "鑄造失敗，檢查開始時間發生錯誤",
+      "error_20001": "鑄造失敗，檢查結束時間發生錯誤",
+      "error_20002": "鑄造失敗，活動尚未開始或已結束",
+      "error_20003": "鑄造失敗，你的錢包位址不在白名單中",
+      "error_20004": "鑄造失敗，錢包位址驗證發生錯誤",
+      "error_20005": "鑄造失敗，錢包交易發生錯誤。交易失敗",
+      "error_20006": "鑄造失敗，使用者中止操作",
+      "error_20007": "鑄造失敗， Metamask 錯誤",
+      "error_20008": "鑄造失敗， Metamask 錯誤",
+      "error_20009": "鑄造失敗， Metamask 錯誤",
+      "error_20010": "鑄造失敗，錢包交易發生錯誤：尚未開始",
+      "error_20011": "鑄造失敗，錢包交易發生錯誤：已結束",
+      "error_20012": "鑄造失敗，錢包交易發生錯誤：數量已滿",
+      "error_20013": "鑄造失敗，錢包交易發生錯誤：此錢包位址可鑄造數量已滿",
+      "error_20014": "鑄造失敗，錢包交易發生錯誤：白名單驗證失敗",
+      "error_20015": "鑄造失敗，錢包交易發生錯誤：交易金額與售價不符",
+      "error_20017": "鑄造失敗，取得售價發生錯誤",
+      "error_30000": "鑄造失敗，檢查開始時間發生錯誤",
+      "error_30001": "鑄造失敗，檢查結束時間發生錯誤",
+      "error_30002": "鑄造失敗，活動尚未開始或已結束",
+      "error_30005": "鑄造失敗，錢包交易發生錯誤",
+      "error_30006": "鑄造失敗，使用者中止操作",
+      "error_30007": "鑄造失敗， Metamask 錯誤",
+      "error_30008": "鑄造失敗， Metamask 錯誤",
+      "error_30009": "鑄造失敗， Metamask 錯誤",
+      "error_30010": "鑄造失敗，錢包交易發生錯誤：尚未開始",
+      "error_30011": "鑄造失敗，錢包交易發生錯誤：已結束",
+      "error_30012": "鑄造失敗，錢包交易發生錯誤：數量已滿",
+      "error_30015": "鑄造失敗，錢包交易發生錯誤：交易金額與售價不符",
+      "error_30017": "鑄造失敗，取得售價發生錯誤",
+      "error_40000": "鑄造失敗，檢查開始時間發生錯誤",
+      "error_40001": "鑄造失敗，檢查結束時間發生錯誤",
+      "error_40002": "鑄造失敗，活動尚未開始或已結束",
+      "error_40005": "鑄造失敗，錢包交易發生錯誤",
+      "error_40006": "鑄造失敗，使用者中止操作",
+      "error_40007": "鑄造失敗， Metamask 錯誤",
+      "error_40008": "鑄造失敗， Metamask 錯誤",
+      "error_40009": "鑄造失敗， Metamask 錯誤",
+      "error_40010": "鑄造失敗，錢包交易發生錯誤：尚未開始",
+      "error_40011": "鑄造失敗，錢包交易發生錯誤：已結束",
+      "error_40012": "鑄造失敗，錢包交易發生錯誤：數量已滿",
+      "error_40013": "鑄造失敗，錢包交易發生錯誤：此錢包位址可鑄造數量已滿",
+      "error_40016": "鑄造失敗，錢包交易發生錯誤：非預購者",
+      "error_40017": "鑄造失敗，取得售價發生錯誤",
+      "error_50000": "預購失敗，檢查開始時間發生錯誤",
+      "error_50001": "預購失敗，檢查結束時間發生錯誤",
+      "error_50002": "預購失敗，活動尚未開始或已結束",
+      "error_50005": "預購失敗，錢包交易發生錯誤",
+      "error_50006": "預購失敗，使用者中止操作",
+      "error_50007": "預購失敗， Metamask 錯誤",
+      "error_50008": "預購失敗， Metamask 錯誤",
+      "error_50009": "預購失敗， Metamask 錯誤",
+      "error_50010": "預購失敗，錢包交易發生錯誤：尚未開始",
+      "error_50011": "預購失敗，錢包交易發生錯誤：已結束",
+      "error_50012": "預購失敗，錢包交易發生錯誤：數量已滿",
+      "error_50013": "預購失敗，錢包交易發生錯誤：此錢包位址可預購數量已滿",
+      "error_50015": "預購失敗，錢包交易發生錯誤：交易金額與售價不符",
+      "error_50017": "預購失敗，取得售價發生錯誤",
+      "error_60000": "鑄造失敗，檢查開始時間發生錯誤",
+      "error_60001": "鑄造失敗，檢查結束時間發生錯誤",
+      "error_60002": "鑄造失敗，活動尚未開始或已結束",
+      "error_60003": "鑄造失敗，你的錢包位址不在白名單中",
+      "error_60004": "鑄造失敗，錢包位址驗證發生錯誤",
+      "error_60005": "鑄造失敗，錢包交易發生錯誤",
+      "error_60006": "鑄造失敗，使用者中止操作",
+      "error_60007": "鑄造失敗， Metamask 錯誤",
+      "error_60008": "鑄造失敗， Metamask 錯誤",
+      "error_60009": "鑄造失敗， Metamask 錯誤",
+      "error_60010": "鑄造失敗，錢包交易發生錯誤：尚未開始",
+      "error_60011": "鑄造失敗，錢包交易發生錯誤：已結束",
+      "error_60012": "鑄造失敗，錢包交易發生錯誤：數量已滿",
+      "error_60013": "鑄造失敗，錢包交易發生錯誤：此錢包位址可鑄造數量已滿",
+      "error_60014": "鑄造失敗，錢包交易發生錯誤：白名單驗證失敗",
+      "error_60015": "鑄造失敗，錢包交易發生錯誤：交易金額與售價不符",
+      "error_60016": "鑄造失敗，錢包交易發生錯誤：非預購者",
+      "error_60017": "鑄造失敗，取得售價發生錯誤",
+      "error_60018": "鑄造失敗，不被接受的操作"
+    }
+  },
+  "COB": {
+    "page1_title": "活動緣起",
+    "page2_title": "徵稿主題",
+    "page3_title": "創作規則",
+    "page4_title": "授權規則",
+    "page5_title": "評分規則",
+    "page6_title": "評審群",
+    "page7_title": "獎勵",
+    "page8_title": "報名流程",
+    "page9_title": "Q&A",
+    "icon_twitter": "欣賞成人組作品",
+    "icon_instagram": "欣賞一般組作品"
+  },
+  "LanguageSwitch": {
+    "title": "語言",
+    "locales": {
+      "en": "English",
+      "ja": "日本語",
+      "th": "ภาษาไทย",
+      "vi": "Tiếng Việt",
+      "zh": "中文"
+    }
+  },
+  "useMarket": {
+    "nft": {
+      "redeem": {
+        "processing": "兌換處理中...",
+        "success": "兌換成功",
+        "done": "兌換完成",
+        "failure": ""
+      },
+      "insert": {
+        "processing": "插入處理中...",
+        "done": "插入完成"
+      },
+      "sell": {
+        "processing": "販賣處理中...",
+        "done": "販賣完成"
+      },
+      "stake": {
+        "processing": "質押處理中...",
+        "done": "質押完成"
+      },
+      "eject": {
+        "processing": "贖回處理中...",
+        "done": "贖回完成"
+      }
+    }
+  },
+  "PlayerNftList": {
+    "title": "NFTs",
+    "item": {
+      "buttons": {
+        "redeem": "兌換",
+        "insert": "插入",
+        "cancel": "取消",
+        "sell": "上架到 NFT 市集"
+      }
+    },
+    "error": {
+      "error_not_token_owner": "你不是這個 NFT 的擁有者",
+      "error_token_not_exist": "這個 NFT 不存在",
+      "error_token_inserted": "這個 NFT 已經插入過了"
+    },
+    "notLoggedIn": {
+      "button": "登入"
+    },
+    "notConnected": {
+      "message": "未連接錢包",
+      "button": "連接"
+    },
+    "incorrectChain": {
+      "message": "切換到幣安鏈。",
+      "button": "切換"
+    },
+    "notInstalled": {
+      "message": "Metamask 未安裝或未啟動，請安裝或重新安裝 Metamask",
+      "button": "安裝"
+    },
+    "empty": {
+      "message": "哈哈，你什麼都沒有。"
+    },
+    "tab1": {
+      "title": "全部",
+      "empty": {
+        "message": "哈哈，你什麼都沒有。"
+      }
+    },
+    "tab2": {
+      "title": "可兌換",
+      "empty": {
+        "message": "你沒有任何可以兌換的 NFT。"
+      }
+    },
+    "tab3": {
+      "title": "可插入",
+      "empty": {
+        "message": "你沒有任何可以插入的 NFT。"
+      }
+    },
+    "tab4": {
+      "title": "已插入",
+      "empty": {
+        "message": "你還沒有插入任何 NFT。"
+      }
+    },
+    "tab5": {
+      "title": "可販賣 (Dev)",
+      "empty": {
+        "message": "你沒有任何可以販賣的 NFT。"
+      }
+    },
+    "tab6": {
+      "title": "銷售中 (Dev)",
+      "empty": {
+        "message": "你沒有任何已在銷售中的 NFT。"
+      }
+    }
+  },
+  "useSkuld": {
+    "logout": {
+      "success": "已登出"
+    },
+    "ethereumNotDetected": {
+      "error": "沒有偵測到錢包"
+    },
+    "chainIdMismatch": {
+      "error": "鏈 ID 不符合"
+    },
+    "noWalletConnected": {
+      "error": "未連接錢包"
+    },
+    "walletSign": {
+      "success": "簽署完成"
+    }
+  },
+  "useMetamask": {
+    "ethereumNotDetected": {
+      "error": "沒有偵測到錢包"
+    },
+    "chainIdMismatch": {
+      "error": "鏈 ID 不符合"
+    },
+    "noWalletConnected": {
+      "error": "未連接錢包"
+    }
+  },
+  "nftShopListForSaleDialog": {
+    "title": "Setting for Listing",
+    "method": {
+      "title": "Sell Method",
+      "label": "Sell Method",
+      "placeholder": "Select sell method",
+      "fixed_price": "FIXED PRICE",
+      "sell_to_highest_price": "SELL TO HIGHEST PRICE",
+      "sell_with_declining_price": "SELL WITH DECLINING PRICE"
+    },
+    "currency": {
+      "title": "Currency",
+      "label": "Currency",
+      "placeholder": "Select currency",
+      "bnb": "BNB",
+      "eth": "ETH",
+      "usdt": "USDT"
+    },
+    "price": {
+      "title": "Price"
+    },
+    "begin": {
+      "title": "Begin",
+      "label": "Begin",
+      "placeholder": "Select begin time",
+      "now": "Now"
+    },
+    "expire": {
+      "title": "Expire",
+      "label": "Expire",
+      "placeholder": "Select expire time",
+      "expire_1d": "1 Day",
+      "expire_7d": "7 Days",
+      "expire_30d": "30 Days"
+    },
+    "action": {
+      "cancel": "Cancel",
+      "submit": {
+        "processing": "Processing...",
+        "button": "List on NFT Market"
+      }
+    }
+  },
+  "ChangePassword": {
+    "title": "WorldOfSlaves.io",
+    "subheader": "修改密碼",
+    "recaptcha": {
+      "label": "我不是機器人"
+    },
+    "password": {
+      "label": "目前密碼",
+      "placeholder": "請輸入目前密碼"
+    },
+    "newpassword": {
+      "label": "新密碼",
+      "placeholder": "請輸入新密碼"
+    },
+    "passwordconfirm": {
+      "label": "新密碼確認",
+      "placeholder": "再次輸入新密碼"
+    },
+    "buttons": {
+      "submit": "修改",
+      "submitted": "已修改",
+      "login": "登入",
+      "signup": "註冊"
+    },
+    "messages": {
+      "failed": "修改密碼未成功，請稍後再試",
+      "error": {
+        "error_20000": "修改密碼未成功，伺服器回應異常，請稍後再試",
+        "error_20003": "修改密碼未成功，伺服器回應異常，請稍後再試",
+        "error_20004": "修改密碼失敗，密碼不正確"
+      }
+    }
+  },
+  "useNotify": {
+    "error": {
+      "tokenExpired": "連線已過期，請重新登入"
+    }
+  },
+  "UserStaking": {
+    "title": "質押",
+    "notInstalled": {
+      "message": "Metamask 未安裝或未啟動，請安裝或重新安裝 Metamask",
+      "button": "下載"
+    },
+    "incorrectChain": {
+      "message": "切換到幣安鏈",
+      "button": "切換",
+      "error": ""
+    },
+    "notConnected": {
+      "message": "未連接錢包",
+      "button": "連接",
+      "error": ""
+    },
+    "notSigned": {
+      "message": "未簽署錢包",
+      "button": "簽署",
+      "error": ""
+    },
+    "error": {
+      "error_160003": "質押操作失敗，沒有偵測到錢包"
+    },
+    "buttons": {
+      "eject": "退出",
+      "ejecting": "退出處理中...",
+      "ejected": "已退出",
+      "close": "關閉",
+      "stake": "質押",
+      "stakeing": "質押處理中...",
+      "staked": "已加入質押",
+      "withdraw": "提領"
+    },
+    "dialog": {
+      "labels": {
+        "loading": "讀取中...",
+        "amount": "可提領額度",
+        "cancel": "",
+        "request": "按下按鈕申請提領",
+        "sign": "或是按下按鈕申請兌換",
+        "redeem": ""
+      },
+      "success": "兌換完成",
+      "buttons": {
+        "request": "提領申請",
+        "requesting": "提領申請中...",
+        "cancel": "取消提領申請",
+        "canceling": "申請取消中...",
+        "redeem": "提領兌換",
+        "redeeming": "提領兌換中...",
+        "sign": "兌換申請",
+        "signing": "兌換申請中..."
+      },
+      "error": {
+        "error_260000": "提領申請發生錯誤，可提領金額太少",
+        "error_260001": "提領申請發生錯誤，已逾期",
+        "error_260002": "提領申請發生錯誤，沒有發現質押紀錄",
+        "error_260003": "提領申請發生錯誤，已逾期"
+      }
+    }
+  }
+}
